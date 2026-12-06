@@ -41,14 +41,14 @@ sann-pah	sanmAE pahFE	500
 sa-pa-tsìn-pōo-tóng	saAE paAE tsimDQ pooJE tongSR	500
 穆斯林	bopKE suAE limGW	1000
 bo̍k-su-lîm	bopKE suAE limGW	500
-人民醒覺黨	jinGE binGE sengSQ katFQ tongSR	1000
 人民醒覺黨	jinGE binGE sengSQ kotFQ tongSR	1000
-jîn-bîn-séng-kak-tóng	jinGE binGE sengSQ katFQ tongSR	500
+人民醒覺黨	jinGE binGE sengSQ katFQ tongSR	1000
 jîn-bîn-séng-kak-tóng	jinGE binGE sengSQ kotFQ tongSR	500
-人民醒覺黨	jinGE binGE tshennSQ katFQ tongSR	1000
+jîn-bîn-séng-kak-tóng	jinGE binGE sengSQ katFQ tongSR	500
 人民醒覺黨	jinGE binGE tshennSQ kotFQ tongSR	1000
-jîn-bîn-tshénn-kak-tóng	jinGE binGE tshennSQ katFQ tongSR	200
+人民醒覺黨	jinGE binGE tshennSQ katFQ tongSR	1000
 jîn-bîn-tshénn-kak-tóng	jinGE binGE tshennSQ kotFQ tongSR	200
+jîn-bîn-tshénn-kak-tóng	jinGE binGE tshennSQ katFQ tongSR	200
 醒覺黨	sengSQ kotFQ tongSR	1000
 醒覺黨	sengSQ katFQ tongSR	1000
 séng-kak-tóng	sengSQ kotFQ tongSR	500
@@ -65,30 +65,30 @@ i-suann-pn̄g-tsuí	iAE suanmAE pngJE tsuiSR	200
 自我覺察	tsuJE ngooSQ kotFQ tshatFE	1000
 tsū-ngóo-kak-tshat	tsuJE ngooSQ katFQ tshatFE	500
 tsū-ngóo-kak-tshat	tsuJE ngooSQ kotFQ tshatFE	500
-自我覺察	tsuJE waSQ kotFQ tshatFE	1000
 自我覺察	tsuJE waSQ katFQ tshatFE	1000
-tsū-wá-kak-tshat	tsuJE waSQ kotFQ tshatFE	200
+自我覺察	tsuJE waSQ kotFQ tshatFE	1000
 tsū-wá-kak-tshat	tsuJE waSQ katFQ tshatFE	200
-自我覺察	tsuJE guaSQ kotFQ tshatFE	1000
+tsū-wá-kak-tshat	tsuJE waSQ kotFQ tshatFE	200
 自我覺察	tsuJE guaSQ katFQ tshatFE	1000
-tsū-guá-kak-tshat	tsuJE guaSQ kotFQ tshatFE	150
+自我覺察	tsuJE guaSQ kotFQ tshatFE	1000
 tsū-guá-kak-tshat	tsuJE guaSQ katFQ tshatFE	150
+tsū-guá-kak-tshat	tsuJE guaSQ kotFQ tshatFE	150
 確定性	khotFQ tengJE sengDE	1000
 確定性	khatFQ tengJE sengDE	1000
 khak-tēng-sèng	khotFQ tengJE sengDE	500
 khak-tēng-sèng	khatFQ tengJE sengDE	500
-確定性	khatFQ tiannJE sengDE	1000
 確定性	khotFQ tiannJE sengDE	1000
-khak-tiānn-sèng	khatFQ tiannJE sengDE	200
+確定性	khatFQ tiannJE sengDE	1000
 khak-tiānn-sèng	khotFQ tiannJE sengDE	200
-不確定性	putFQ khotFQ tengJE sengDE	1000
+khak-tiānn-sèng	khatFQ tiannJE sengDE	200
 不確定性	putFQ khatFQ tengJE sengDE	1000
-put-khak-tēng-sèng	putFQ khotFQ tengJE sengDE	500
+不確定性	putFQ khotFQ tengJE sengDE	1000
 put-khak-tēng-sèng	putFQ khatFQ tengJE sengDE	500
-不確定性	putFQ khatFQ tiannJE sengDE	1000
+put-khak-tēng-sèng	putFQ khotFQ tengJE sengDE	500
 不確定性	putFQ khotFQ tiannJE sengDE	1000
-put-khak-tiānn-sèng	putFQ khatFQ tiannJE sengDE	200
+不確定性	putFQ khatFQ tiannJE sengDE	1000
 put-khak-tiānn-sèng	putFQ khotFQ tiannJE sengDE	200
+put-khak-tiānn-sèng	putFQ khatFQ tiannJE sengDE	200
 屏蔽力	pimGE piDQ latKQ	1000
 pîn-pì-la̍t	pimGE piDQ latKQ	500
 屏蔽力	pimGE piDQ lekKQ	1000
@@ -113,18 +113,18 @@ bîn-pak	bimGE pakFE	200
 bân-pak-lâng	bamGE pakFQ langGW	500
 閩北人	bimGE pakFQ langGW	1000
 bîn-pak-lâng	bimGE pakFQ langGW	200
-閩北菜	banGE potFQ tshaiDE	1000
 閩北菜	banGE patFQ tshaiDE	1000
+閩北菜	banGE potFQ tshaiDE	1000
 閩北菜	bamGE pakFQ tshaiDE	1000
-bân-pak-tshài	banGE potFQ tshaiDE	500
 bân-pak-tshài	banGE patFQ tshaiDE	500
+bân-pak-tshài	banGE potFQ tshaiDE	500
 bân-pak-tshài	bamGE pakFQ tshaiDE	500
 閩北菜	binGE patFQ tshaiDE	1000
-閩北菜	binGE potFQ tshaiDE	1000
 閩北菜	bimGE pakFQ tshaiDE	1000
+閩北菜	binGE potFQ tshaiDE	1000
 bîn-pak-tshài	binGE patFQ tshaiDE	200
-bîn-pak-tshài	binGE potFQ tshaiDE	200
 bîn-pak-tshài	bimGE pakFQ tshaiDE	200
+bîn-pak-tshài	binGE potFQ tshaiDE	200
 閩北話	bamGE pakFQ uaJE	1000
 bân-pak-uā	bamGE pakFQ uaJE	500
 閩北話	bimGE pakFQ uaJE	1000
@@ -149,14 +149,14 @@ khó-tho̍k-sèng	khoSQ thopKE sengDE	500
 pîn-pì	pimGE piDE	500
 基本盤	kiAE pumSQ puannGW	1000
 ki-pún-puânn	kiAE pumSQ puannGW	500
-覺得	kotFQ titFE	1000
 覺得	katFQ titFE	1000
-kak-tit	kotFQ titFE	500
+覺得	kotFQ titFE	1000
 kak-tit	katFQ titFE	500
-覺得	katFQ tekFE	1000
+kak-tit	kotFQ titFE	500
 覺得	kotFQ tekFE	1000
-kak-tek	katFQ tekFE	200
+覺得	katFQ tekFE	1000
 kak-tek	kotFQ tekFE	200
+kak-tek	katFQ tekFE	200
 意難平	iDQ lamGE pengGW	1000
 ì-lân-pêng	iDQ lamGE pengGW	500
 默寫	bepKE siaSR	1000
@@ -191,10 +191,10 @@ kiat-tsenn-phín	kiatFQ tsenmAE phinSR	500
 hiâm-gî-jîn	hiamGE biGE jinGW	500
 嫌疑人	hiamGE biGE langGW	1000
 hiâm-gî-lâng	hiamGE biGE langGW	200
-確切	khatFQ tshiatFE	1000
 確切	khotFQ tshiatFE	1000
-khak-tshiat	khatFQ tshiatFE	500
+確切	khatFQ tshiatFE	1000
 khak-tshiat	khotFQ tshiatFE	500
+khak-tshiat	khatFQ tshiatFE	500
 悶悶不樂	bunJE bumJE putFQ lokKQ	1000
 būn-būn-put-lo̍k	bunJE bumJE putFQ lokKQ	500
 餐飲業	tshanAE imSQ biapKQ	1000
@@ -239,10 +239,10 @@ pah-hūn-pah	pahFQ humJE pahFE	500
 tshek-sóo	tshepFQ sooSR	500
 遠房	huinmJE pangGW	1000
 huīnn-pâng	huinmJE pangGW	500
-泊車場	patKE tshiaAE tionnGW	1000
 泊車場	potKE tshiaAE tionnGW	1000
-pa̍k-tshia-tiônn	patKE tshiaAE tionnGW	500
+泊車場	patKE tshiaAE tionnGW	1000
 pa̍k-tshia-tiônn	potKE tshiaAE tionnGW	500
+pa̍k-tshia-tiônn	patKE tshiaAE tionnGW	500
 正品	tsianmDQ phinSR	1000
 tsiànn-phín	tsianmDQ phinSR	500
 精神病	tsengAE simGE pennJE	1000
@@ -303,6 +303,10 @@ bûn-pe̍eh	bumGE peehKQ	500
 ge̍k-si̍p	gepKE sipKQ	500
 換房	uanmJE pangGW	1000
 uānn-pâng	uanmJE pangGW	500
+壬午	jimGE booJE	1000
+jîm-gōo	jimGE booJE	500
+壬午年	jimGE booJE niGW	1000
+jîm-gōo-nî	jimGE booJE niGW	500
 一點仔	tsitKE tiamSQ maSR	1000
 tsi̍t-tiám-á	tsitKE tiamSQ maSR	500
 一礐屎	tsitKE hapKE saiSR	1000
@@ -321,20 +325,20 @@ sann-kenn-puànn-mêe	sannAE kenmAE puannDQ meeGW	500
 tshuan-puè	tshuamAE pueDE	500
 干貝	kamAE pueDE	1000
 kan-puè	kamAE pueDE	500
-三角窗	sannAE katFQ thangAQ	1000
 三角窗	sannAE kotFQ thangAQ	1000
-sann-kak-thang	sannAE katFQ thangAQ	500
+三角窗	sannAE katFQ thangAQ	1000
 sann-kak-thang	sannAE kotFQ thangAQ	500
+sann-kak-thang	sannAE katFQ thangAQ	500
 山坪	suanmAE pennGW	1000
 suann-pênn	suanmAE pennGW	500
 山坪	suanmAE phiannGW	1000
 suann-phiânn	suanmAE phiannGW	200
 上殕	tshionmJE phuSR	1000
 tshiōnn-phú	tshionmJE phuSR	500
-大腹肚	tuaJE potFQ tooSR	1000
 大腹肚	tuaJE patFQ tooSR	1000
-tuā-pak-tóo	tuaJE potFQ tooSR	500
+大腹肚	tuaJE potFQ tooSR	1000
 tuā-pak-tóo	tuaJE patFQ tooSR	500
+tuā-pak-tóo	tuaJE potFQ tooSR	500
 勻勻仔	unGE unGE naSR	1000
 ûn-ûn-á	unGE unGE naSR	500
 勻勻仔火	unGE unGE naSQ hueSR	1000
@@ -365,30 +369,30 @@ bûn-bûn-á-tshiò	bunGE bunGE naSQ tshioDE	500
 bo̍k-sim-pang	bopKE simAE pangAQ	500
 毋甘願	mJE kamAE buanJE	1000
 m̄ kam-guān	mJE kamAE buanJE	500
-木匠	botKE tshionnJE	1000
 木匠	batKE tshionnJE	1000
-ba̍k-tshiōnn	botKE tshionnJE	500
+木匠	botKE tshionnJE	1000
 ba̍k-tshiōnn	batKE tshionnJE	500
+ba̍k-tshiōnn	botKE tshionnJE	500
 木虱	bapKE satFE	1000
 木蝨	bapKE satFE	250
 ba̍k-sat	bapKE satFE	500
 反背	huamSQ pueJE	1000
 huán-puē	huamSQ pueJE	500
-否腹肚	phainmSQ pakFQ tooSR	1000
 否腹肚	phainnSQ potFQ tooSR	1000
 否腹肚	phainnSQ patFQ tooSR	1000
-歹腹肚	phainmSQ pakFQ tooSR	250
+否腹肚	phainmSQ pakFQ tooSR	1000
 歹腹肚	phainnSQ potFQ tooSR	250
 歹腹肚	phainnSQ patFQ tooSR	250
-pháinn-pak-tóo	phainmSQ pakFQ tooSR	500
+歹腹肚	phainmSQ pakFQ tooSR	250
 pháinn-pak-tóo	phainnSQ potFQ tooSR	500
 pháinn-pak-tóo	phainnSQ patFQ tooSR	500
-否腹肚	phaiSQ potFQ tooSR	1000
+pháinn-pak-tóo	phainmSQ pakFQ tooSR	500
 否腹肚	phaiSQ patFQ tooSR	1000
-歹腹肚	phaiSQ potFQ tooSR	250
+否腹肚	phaiSQ potFQ tooSR	1000
 歹腹肚	phaiSQ patFQ tooSR	250
-phái-pak-tóo	phaiSQ potFQ tooSR	200
+歹腹肚	phaiSQ potFQ tooSR	250
 phái-pak-tóo	phaiSQ patFQ tooSR	200
+phái-pak-tóo	phaiSQ potFQ tooSR	200
 文憑	bumGE pengGW	1000
 bûn-pêng	bumGE pengGW	500
 文憑	bumGE pinGW	1000
@@ -441,10 +445,10 @@ tánn-pān	tanmSQ panJE	500
 pênn-poo	penmGE pooAQ	500
 生囡仔	sennAE ginSQ naSR	1000
 senn-gín-á	sennAE ginSQ naSR	500
-目地	botKE teJE	1000
 目地	batKE teJE	1000
-ba̍k-tē	botKE teJE	500
+目地	botKE teJE	1000
 ba̍k-tē	batKE teJE	500
+ba̍k-tē	botKE teJE	500
 目色	bapKE sekFE	1000
 ba̍k-sek	bapKE sekFE	500
 目前	batKE tsengGW	1000
@@ -455,22 +459,22 @@ ba̍k-tsêng	botKE tsengGW	150
 ba̍k-sái	bapKE saiSR	500
 目屎膏	bapKE saiSQ koAQ	1000
 ba̍k-sái-ko	bapKE saiSQ koAQ	500
-目針	botKE tsiamAQ	1000
 目針	batKE tsiamAQ	1000
-ba̍k-tsiam	botKE tsiamAQ	500
+目針	botKE tsiamAQ	1000
 ba̍k-tsiam	batKE tsiamAQ	500
-目針	botKE tsamAQ	1000
+ba̍k-tsiam	botKE tsiamAQ	500
 目針	batKE tsamAQ	1000
-ba̍k-tsam	botKE tsamAQ	200
+目針	botKE tsamAQ	1000
 ba̍k-tsam	batKE tsamAQ	200
+ba̍k-tsam	botKE tsamAQ	200
 目珠	batKE tsiuAQ	1000
 目珠	botKE tsiuAQ	1000
 ba̍k-tsiu	batKE tsiuAQ	500
 ba̍k-tsiu	botKE tsiuAQ	500
-目珠仁	botKE tsiuAE jinGW	1000
 目珠仁	batKE tsiuAE jinGW	1000
-ba̍k-tsiu-jîn	botKE tsiuAE jinGW	500
+目珠仁	botKE tsiuAE jinGW	1000
 ba̍k-tsiu-jîn	batKE tsiuAE jinGW	500
+ba̍k-tsiu-jîn	botKE tsiuAE jinGW	500
 目睫毛	botKE tsiahFQ mooGW	1000
 目睫毛	batKE tsiahFQ mooGW	1000
 ba̍k-tsiah-môo	botKE tsiahFQ mooGW	500
@@ -487,10 +491,10 @@ ba̍k-tsiu-môo	botKE tsiuAE mooGW	500
 目珠皮	batKE tsiuAE phueGW	1000
 ba̍k-tsiu-phuê	botKE tsiuAE phueGW	500
 ba̍k-tsiu-phuê	batKE tsiuAE phueGW	500
-目頭	batKE thauGW	1000
 目頭	botKE thauGW	1000
-ba̍k-thâu	batKE thauGW	500
+目頭	batKE thauGW	1000
 ba̍k-thâu	botKE thauGW	500
+ba̍k-thâu	batKE thauGW	500
 甘願	kamAE buanJE	1000
 kam-guān	kamAE buanJE	500
 白鑠鑠	peehKE siapFQ siakFE	1000
@@ -533,10 +537,10 @@ sí-gín-á	siSQ ginSQ naSR	500
 huānn-puânn	huanmJE puannGW	500
 耳扒	hinmJE peeGW	1000
 hīnn-pêe	hinmJE peeGW	500
-羊角豆	ionnGE katFQ tauJE	1000
 羊角豆	ionnGE kotFQ tauJE	1000
-iônn-kak-tāu	ionnGE katFQ tauJE	500
+羊角豆	ionnGE katFQ tauJE	1000
 iônn-kak-tāu	ionnGE kotFQ tauJE	500
+iônn-kak-tāu	ionnGE katFQ tauJE	500
 色素	sepFQ sooDE	1000
 sek-sòo	sepFQ sooDE	500
 竹筍	tepFQ sunSR	1000
@@ -564,10 +568,10 @@ phôo-lān-pha	phooGE lamJE phaAQ	500
 沃水	atFQ tsuiSR	1000
 ak-tsuí	otFQ tsuiSR	500
 ak-tsuí	atFQ tsuiSR	500
-沐手	botFQ tshiuSR	1000
 沐手	batFQ tshiuSR	1000
-bak-tshiú	botFQ tshiuSR	500
+沐手	botFQ tshiuSR	1000
 bak-tshiú	batFQ tshiuSR	500
+bak-tshiú	botFQ tshiuSR	500
 沐水	batFE tsuiSR	1000
 沐水	botFE tsuiSR	1000
 bak tsuí	batFE tsuiSR	500
@@ -596,10 +600,10 @@ kak-thâu	kotFQ thauGW	500
 kak-thâu	katFQ thauGW	500
 見擺	kiamDQ paiSR	1000
 kiàn-pái	kiamDQ paiSR	500
-使目箭	saiSQ batKE tsinnDE	1000
 使目箭	saiSQ botKE tsinnDE	1000
-sái-ba̍k-tsìnn	saiSQ batKE tsinnDE	500
+使目箭	saiSQ batKE tsinnDE	1000
 sái-ba̍k-tsìnn	saiSQ botKE tsinnDE	500
+sái-ba̍k-tsìnn	saiSQ batKE tsinnDE	500
 亞鉛鉼	aAE iamGE phiannSR	1000
 a-iân-phiánn	aAE iamGE phiannSR	500
 刻印仔	khekFQ inDQ naSR	1000
@@ -644,10 +648,10 @@ ho̍k-sāi	hopKE saiJE	500
 huat-la̍t	huaFQ latKQ	500
 牧師	bopKE suAQ	1000
 bo̍k-su	bopKE suAQ	500
-空殼支票	khangAE khotFQ tsiAE phioDE	1000
 空殼支票	khangAE khatFQ tsiAE phioDE	1000
-khang-khak-tsi-phiò	khangAE khotFQ tsiAE phioDE	500
+空殼支票	khangAE khotFQ tsiAE phioDE	1000
 khang-khak-tsi-phiò	khangAE khatFQ tsiAE phioDE	500
+khang-khak-tsi-phiò	khangAE khotFQ tsiAE phioDE	500
 芡芳	khiamDQ phangAQ	1000
 khiàn-phang	khiamDQ phangAQ	500
 金言	kimAE bianGW	1000
@@ -666,19 +670,20 @@ pó-un-pue	poSQ umAE pueAQ	500
 tsiân-puè	tsiamGE pueDE	500
 厚面皮	kauJE bimJE phueGW	1000
 kāu-bīn-phuê	kauJE bimJE phueGW	500
-咯痰	khatKE thamGW	1000
 咯痰	khotKE thamGW	1000
-kha̍k-thâm	khatKE thamGW	500
+咯痰	khatKE thamGW	1000
 kha̍k-thâm	khotKE thamGW	500
+kha̍k-thâm	khatKE thamGW	500
 宣佈	suamAE pooDE	1000
+宣布	suamAE pooDE	250
 suan-pòo	suamAE pooDE	500
 查某囡仔	tsaAE booSQ ginSQ naSR	1000
 奼姥囡仔	tsaAE booSQ ginSQ naSR	200
 姹姥囡仔	tsaAE booSQ ginSQ naSR	100
 tsa-bóo-gín-á	tsaAE booSQ ginSQ naSR	500
 查甫囡仔	taAE pooAE ginSQ naSR	1000
-查夫囡仔	taAE pooAE ginSQ naSR	250
-諸夫囡仔	taAE pooAE ginSQ naSR	200
+諸夫囡仔	taAE pooAE ginSQ naSR	250
+查夫囡仔	taAE pooAE ginSQ naSR	200
 丈夫囡仔	taAE pooAE ginSQ naSR	150
 ta-poo-gín-á	taAE pooAE ginSQ naSR	500
 洗衫枋	seSQ sanmAE pangAQ	1000
@@ -719,16 +724,16 @@ tián-pó	tiamSQ poSR	500
 恁父	limSQ peeJE	1000
 乃父	limSQ peeJE	250
 lín-pēe	limSQ peeJE	500
-捒走	satFQ tsauSR	1000
 捒走	sotFQ tsauSR	1000
-搡走	satFQ tsauSR	250
+捒走	satFQ tsauSR	1000
 搡走	sotFQ tsauSR	250
-sak-tsáu	satFQ tsauSR	500
+搡走	satFQ tsauSR	250
 sak-tsáu	sotFQ tsauSR	500
-捒做堆	sotFQ tsoDQ tuiAQ	1000
+sak-tsáu	satFQ tsauSR	500
 捒做堆	satFQ tsoDQ tuiAQ	1000
-sak-tsò-tui	sotFQ tsoDQ tuiAQ	500
+捒做堆	sotFQ tsoDQ tuiAQ	1000
 sak-tsò-tui	satFQ tsoDQ tuiAQ	500
+sak-tsò-tui	sotFQ tsoDQ tuiAQ	500
 捆縛	khumSQ pakKQ	1000
 khún-pa̍k	khumSQ pakKQ	500
 根本	kimAE punSR	1000
@@ -776,10 +781,10 @@ kan-á-sun	kanAE naSQ sunAQ	500
 剪布	tsiamSQ pooDE	1000
 tsián-pòo	tsiamSQ pooDE	500
 偏偏	phiamAE phianAQ	1000
-偏偏仔	phiamAE phianAE aSR	1000
 偏偏仔	phianAE phianAE naSR	1000
-phian-phian-á	phiamAE phianAE aSR	500
+偏偏仔	phiamAE phianAE aSR	1000
 phian-phian-á	phianAE phianAE naSR	500
+phian-phian-á	phiamAE phianAE aSR	500
 假銀票	keeSQ gimGE phioDE	1000
 kée-gîn-phiò	keeSQ gimGE phioDE	500
 偏僻	phiamAE phiahFE	1000
@@ -864,14 +869,15 @@ n̂g-gìm-gìm	ngGE gimDQ bimDE	200
 thuân-phiò	thuamGE phioDE	500
 傳票	tshuamGE phioDE	1000
 tshuân-phiò	tshuamGE phioDE	200
+thiân-pún	thiamGE punSR	500
 嫌疑	hiamGE biGW	1000
 hiâm-gî	hiamGE biGW	500
 想空想縫	sionnJE khangAE sionmJE phangJE	1000
 siōnn-khang-siōnn-phāng	sionnJE khangAE sionmJE phangJE	500
-慄慄掣	lakKE lotKE tshuahFE	1000
 慄慄掣	lakKE latKE tshuahFE	1000
-la̍k-la̍k-tshuah	lakKE lotKE tshuahFE	500
+慄慄掣	lakKE lotKE tshuahFE	1000
 la̍k-la̍k-tshuah	lakKE latKE tshuahFE	500
+la̍k-la̍k-tshuah	lakKE lotKE tshuahFE	500
 搦屎搦尿	lapKE saiSQ lakKE jioJE	1000
 la̍k-sái-la̍k-jiō	lapKE saiSQ lakKE jioJE	500
 新婦	simAE puJE	1000
@@ -896,22 +902,22 @@ bān-liân-pit	banJE liamGE pitFE	500
 lo̍k-sêng	lopKE sengGW	500
 落色	lapFQ sekFE	1000
 lak-sek	lapFQ sekFE	500
-腹肚	potFQ tooSR	1000
 腹肚	patFQ tooSR	1000
-pak-tóo	potFQ tooSR	500
+腹肚	potFQ tooSR	1000
 pak-tóo	patFQ tooSR	500
-腹肚尾	potFQ tooSQ bueSR	1000
+pak-tóo	potFQ tooSR	500
 腹肚尾	patFQ tooSQ bueSR	1000
-pak-tóo-bué	potFQ tooSQ bueSR	500
+腹肚尾	potFQ tooSQ bueSR	1000
 pak-tóo-bué	patFQ tooSQ bueSR	500
-腹肚枵	patFQ tooSQ iauAQ	1000
+pak-tóo-bué	potFQ tooSQ bueSR	500
 腹肚枵	potFQ tooSQ iauAQ	1000
-pak-tóo-iau	patFQ tooSQ iauAQ	500
+腹肚枵	patFQ tooSQ iauAQ	1000
 pak-tóo-iau	potFQ tooSQ iauAQ	500
+pak-tóo-iau	patFQ tooSQ iauAQ	500
 萬般	bamJE puannAQ	1000
 bān-puann	bamJE puannAQ	500
 落選	lopKE suanSR	1000
-lo̍k-suán	lopKE suanSR	500
+lo̍k-suán	lopKE suanSR	200
 鉛筆	iamGE pitFE	1000
 iân-pit	iamGE pitFE	500
 鉛筆絞	iamGE pitFQ kaSR	1000
@@ -966,26 +972,26 @@ gîn-phiò	gimGE phioDE	500
 khin-po̍h	khimAE pohKQ	500
 魂魄	humGE phekFE	1000
 hûn-phek	humGE phekFE	500
-鼻目喙	phinnJE batKE tshuiDE	1000
 鼻目喙	phinnJE botKE tshuiDE	1000
-鼻目嘴	phinnJE batKE tshuiDE	250
+鼻目喙	phinnJE batKE tshuiDE	1000
 鼻目嘴	phinnJE botKE tshuiDE	250
-phīnn-ba̍k-tshuì	phinnJE batKE tshuiDE	500
+鼻目嘴	phinnJE batKE tshuiDE	250
 phīnn-ba̍k-tshuì	phinnJE botKE tshuiDE	500
-鼻目喙	phiJE batKE tshuiDE	1000
+phīnn-ba̍k-tshuì	phinnJE batKE tshuiDE	500
 鼻目喙	phiJE botKE tshuiDE	1000
-鼻目嘴	phiJE batKE tshuiDE	250
+鼻目喙	phiJE batKE tshuiDE	1000
 鼻目嘴	phiJE botKE tshuiDE	250
-phī-ba̍k-tshuì	phiJE batKE tshuiDE	200
+鼻目嘴	phiJE batKE tshuiDE	250
 phī-ba̍k-tshuì	phiJE botKE tshuiDE	200
+phī-ba̍k-tshuì	phiJE batKE tshuiDE	200
 鼻芳	phinmJE phangAQ	1000
 phīnn-phang	phinmJE phangAQ	500
 儉儉用	khiamJE khiamJE maSR iongDE	1000
 khiām-khiām-á iòng	khiamJE khiamJE maSR iongDE	200
-墨斗	batKE tauSR	1000
 墨斗	botKE tauSR	1000
-ba̍k-táu	batKE tauSR	500
+墨斗	batKE tauSR	1000
 ba̍k-táu	botKE tauSR	500
+ba̍k-táu	batKE tauSR	500
 墨水	batKE tsuiSR	1000
 墨水	botKE tsuiSR	1000
 ba̍k-tsuí	batKE tsuiSR	500
@@ -1000,14 +1006,14 @@ ba̍k-tshat	botKE tshatFE	500
 ba̍k-tshat	batKE tshatFE	500
 影片	ianmSQ phinnDE	1000
 iánn-phìnn	ianmSQ phinnDE	500
-戮鑽	latFQ tsuinnDE	1000
 戮鑽	lotFQ tsuinnDE	1000
-lak-tsuìnn	latFQ tsuinnDE	500
+戮鑽	latFQ tsuinnDE	1000
 lak-tsuìnn	lotFQ tsuinnDE	500
-樂隊	gotKE tuiJE	1000
+lak-tsuìnn	latFQ tsuinnDE	500
 樂隊	gatKE tuiJE	1000
-ga̍k-tuī	gotKE tuiJE	500
+樂隊	gotKE tuiJE	1000
 ga̍k-tuī	gatKE tuiJE	500
+ga̍k-tuī	gotKE tuiJE	500
 熟似	sepKE saiJE	1000
 se̍k-sāi	sepKE saiJE	500
 熟似人	sepKE saiJE langGW	1000
@@ -1046,14 +1052,14 @@ ha̍k-su̍t	hapKE sutKQ	500
 hiàn-peng	hiamDQ pengAQ	500
 擔肥	tanmAE puiGW	1000
 tann-puî	tanmAE puiGW	500
-擉算盤	tiapKQ suinnDQ puannGW	1000
 擉算盤	tiakKQ suinmDQ puannGW	1000
-tia̍k suìnn-puânn	tiapKQ suinnDQ puannGW	500
+擉算盤	tiapKQ suinnDQ puannGW	1000
 tia̍k suìnn-puânn	tiakKQ suinmDQ puannGW	500
-橐袋	latFQ teJE	1000
+tia̍k suìnn-puânn	tiapKQ suinnDQ puannGW	500
 橐袋	lotFQ teJE	1000
-lak-tē	latFQ teJE	500
+橐袋	latFQ teJE	1000
 lak-tē	lotFQ teJE	500
+lak-tē	latFQ teJE	500
 激心	kepFQ simAQ	1000
 kek-sim	kepFQ simAQ	500
 歷史	lepKE suSR	1000
@@ -1072,12 +1078,16 @@ būn-puīnn	bumJE puinnJE	500
 縛糉	patKQ tsangDE	250
 pa̍k tsàng	potKQ tsangDE	500
 pa̍k tsàng	patKQ tsangDE	500
-褪腹裼	thngDQ patFQ thehFE	1000
 褪腹裼	thngDQ potFQ thehFE	1000
-thǹg-pak-theh	thngDQ patFQ thehFE	500
+褪腹裼	thngDQ patFQ thehFE	1000
 thǹg-pak-theh	thngDQ potFQ thehFE	500
+thǹg-pak-theh	thngDQ patFQ thehFE	500
 選票	suamSQ phioDE	1000
 suán-phiò	suamSQ phioDE	500
+頭目鳥	thauGE botKE tsiauSR	1000
+頭目鳥	thauGE batKE tsiauSR	1000
+thâu-ba̍k-tsiáu	thauGE botKE tsiauSR	500
+thâu-ba̍k-tsiáu	thauGE batKE tsiauSR	500
 餡餅	anmJE piannSR	1000
 ānn-piánn	anmJE piannSR	500
 檢驗	kiamSQ biamJE	1000
@@ -1090,10 +1100,10 @@ huan-pán	huamAE panSR	500
 tsuán-piàn	tsuamSQ pianDE	500
 颺颺飛	iannJE ianmJE pueAQ	1000
 iānn-iānn-pue	iannJE ianmJE pueAQ	500
-曝粟	photKQ tshekFE	1000
 曝粟	phatKQ tshekFE	1000
-pha̍k tshek	photKQ tshekFE	500
+曝粟	photKQ tshekFE	1000
 pha̍k tshek	phatKQ tshekFE	500
+pha̍k tshek	photKQ tshekFE	500
 穩心仔	unSQ simAE maSR	1000
 ún-sim-á	unSQ simAE maSR	500
 穩觸觸	unSQ tatFQ takFE	1000
@@ -1113,10 +1123,10 @@ tak-tsi̍h	tatFQ tsihKQ	500
 覺醒	kotFQ tshennSR	1000
 kak-tshénn	katFQ tshennSR	500
 kak-tshénn	kotFQ tshennSR	500
-讀冊	thatKE tsheehFE	1000
 讀冊	thotKE tsheehFE	1000
-tha̍k-tsheeh	thatKE tsheehFE	500
+讀冊	thatKE tsheehFE	1000
 tha̍k-tsheeh	thotKE tsheehFE	500
+tha̍k-tsheeh	thatKE tsheehFE	500
 讀冊人	thotKE tsheehFQ langGW	1000
 讀冊人	thatKE tsheehFQ langGW	1000
 tha̍k-tsheeh-lâng	thotKE tsheehFQ langGW	500
@@ -1143,10 +1153,10 @@ tshîm-á	tshimGE maSR	500
 bân-phuê	bamGE phueGW	500
 蠻皮癬	bamGE phueGE sianSR	1000
 bân-phuê-sián	bamGE phueGE sianSR	500
-贌田	potKE tshanGW	1000
 贌田	patKE tshanGW	1000
-pa̍k-tshân	potKE tshanGW	500
+贌田	potKE tshanGW	1000
 pa̍k-tshân	patKE tshanGW	500
+pa̍k-tshân	potKE tshanGW	500
 𡳞脬	lamJE phaAQ	1000
 膦脬	lamJE phaAQ	250
 𡳞葩	lamJE phaAQ	200
@@ -1166,10 +1176,10 @@ kinn-puīnn	kinmAE puinnJE	500
 羹飯	kenmAE puinnJE	1000
 焿飯	kenmAE puinnJE	200
 kenn-puīnn	kenmAE puinnJE	200
-觸纏	totFQ tinnGW	1000
 觸纏	tatFQ tinnGW	1000
-tak-tînn	totFQ tinnGW	500
+觸纏	totFQ tinnGW	1000
 tak-tînn	tatFQ tinnGW	500
+tak-tînn	totFQ tinnGW	500
 七晏八晏	tshitFQ uanmDQ pehFQ uannDE	1000
 tshit-uànn-peh-uànn	tshitFQ uanmDQ pehFQ uannDE	500
 七晏八晏	tshytFQ uanmDQ pehFQ uannDE	1000
@@ -1185,22 +1195,22 @@ m̄-tsiânn-gín-á	mJE tsiannGE ginSQ naSR	500
 tsiànn-pān	tsianmDQ panJE	500
 生本	senmAE punSR	1000
 senn-pún	senmAE punSR	500
-目睭遮	batKE tsiuAE tsiaAQ	1000
 目睭遮	botKE tsiuAE tsiaAQ	1000
-ba̍k-tsiu-tsia	batKE tsiuAE tsiaAQ	500
+目睭遮	batKE tsiuAE tsiaAQ	1000
 ba̍k-tsiu-tsia	botKE tsiuAE tsiaAQ	500
+ba̍k-tsiu-tsia	batKE tsiuAE tsiaAQ	500
 囡仔頭王	ginSQ naSQ thauGE ongGW	1000
 gín-á-thâu-ông	ginSQ naSQ thauGE ongGW	500
 忘恩背義	bongJE umAE pueJE giJE	1000
 bōng-un-puē-gī	bongJE umAE pueJE giJE	500
 罕罕仔	hanSQ hanSR naSR	1000
 hán-hán--á	hanSQ hanSR naSR	500
-空殼厝	khangAE khatFQ tshuDE	1000
 空殼厝	khangAE khotFQ tshuDE	1000
-空殼茨	khangAE khatFQ tshuDE	250
+空殼厝	khangAE khatFQ tshuDE	1000
 空殼茨	khangAE khotFQ tshuDE	250
-khang-khak-tshù	khangAE khatFQ tshuDE	500
+空殼茨	khangAE khatFQ tshuDE	250
 khang-khak-tshù	khangAE khotFQ tshuDE	500
+khang-khak-tshù	khangAE khatFQ tshuDE	500
 金鑠鑠	kimAE siapFQ siakFE	1000
 kim-siak-siak	kimAE siapFQ siakFE	500
 看破骹手	khuanmDQ phuaDQ khaAE tshiuSR	1000
@@ -1230,30 +1240,30 @@ the̍h-gín-á	thehKE ginSQ naSR	500
 khùn-phiah	khumDQ phiahFE	500
 腰痠背疼	ioAE suinmAE pueJE thiannDE	1000
 io-suinn-puē-thiànn	ioAE suinmAE pueJE thiannDE	500
-腹腸	potFQ tngGW	1000
 腹腸	patFQ tngGW	1000
-pak-tn̂g	potFQ tngGW	500
+腹腸	potFQ tngGW	1000
 pak-tn̂g	patFQ tngGW	500
+pak-tn̂g	potFQ tngGW	500
 萬不幸	bamJE putFQ hengJE	1000
 bān-put-hēng	bamJE putFQ hengJE	500
-落漆	lotFQ tshatFE	1000
 落漆	latFQ tshatFE	1000
-lak-tshat	lotFQ tshatFE	500
+落漆	lotFQ tshatFE	1000
 lak-tshat	latFQ tshatFE	500
+lak-tshat	lotFQ tshatFE	500
 香芳	hionmAE phangAQ	1000
 hionn-phang	hionmAE phangAQ	500
-摔大眠	siotFQ tuaJE binGW	1000
 摔大眠	siatFQ tuaJE binGW	1000
-siak-tuā-bîn	siotFQ tuaJE binGW	500
+摔大眠	siotFQ tuaJE binGW	1000
 siak-tuā-bîn	siatFQ tuaJE binGW	500
-縛骹縛手	pakKE khaAE patKE tshiuSR	1000
+siak-tuā-bîn	siotFQ tuaJE binGW	500
 縛骹縛手	pakKE khaAE potKE tshiuSR	1000
-縛跤縛手	pakKE khaAE patKE tshiuSR	250
+縛骹縛手	pakKE khaAE patKE tshiuSR	1000
 縛跤縛手	pakKE khaAE potKE tshiuSR	250
-縛腳縛手	pakKE khaAE patKE tshiuSR	200
+縛跤縛手	pakKE khaAE patKE tshiuSR	250
 縛腳縛手	pakKE khaAE potKE tshiuSR	200
-pa̍k-kha-pa̍k-tshiú	pakKE khaAE patKE tshiuSR	500
+縛腳縛手	pakKE khaAE patKE tshiuSR	200
 pa̍k-kha-pa̍k-tshiú	pakKE khaAE potKE tshiuSR	500
+pa̍k-kha-pa̍k-tshiú	pakKE khaAE patKE tshiuSR	500
 金言玉語	kimAE bianGE giokKE guSR	1000
 kim-giân-gio̍k-gú	kimAE bianGE giokKE guSR	500
 金言玉語	kimAE bianGE giokKE uSR	1000
@@ -1276,10 +1286,10 @@ pok-sèng-kuà	popFQ sengDQ kuaDE	500
 ûn-ûn-á-sī	unGE unGE naSQ siJE	500
 不顛不戒	putFQ tiamAE putFQ kaiDE	1000
 put-tian-put-kài	putFQ tiamAE putFQ kaiDE	500
-北斗星	potFQ tauSQ tshennAQ	1000
 北斗星	patFQ tauSQ tshennAQ	1000
-pak-táu-tshenn	potFQ tauSQ tshennAQ	500
+北斗星	potFQ tauSQ tshennAQ	1000
 pak-táu-tshenn	patFQ tauSQ tshennAQ	500
+pak-táu-tshenn	potFQ tauSQ tshennAQ	500
 半肥㾪	puanmDQ puiGE sanSR	1000
 半肥瘦	puanmDQ puiGE sanSR	250
 puànn-puî-sán	puanmDQ puiGE sanSR	500
@@ -1316,10 +1326,10 @@ sí-gín-á-the	siSQ ginSQ naSQ theAQ	200
 tiónn-pâng	tionmSQ pangGW	500
 扁扁	pinmSQ pinnSR	1000
 pínn-pínn	pinmSQ pinnSR	500
-看無目地	khuannDE boGW botKE teJE	1000
 看無目地	khuannDE boGW batKE teJE	1000
-khuànn bô ba̍k-tē	khuannDE boGW botKE teJE	500
+看無目地	khuannDE boGW botKE teJE	1000
 khuànn bô ba̍k-tē	khuannDE boGW batKE teJE	500
+khuànn bô ba̍k-tē	khuannDE boGW botKE teJE	500
 捒倒	sotFQ toSR	1000
 捒倒	satFQ toSR	1000
 sak-tó	sotFQ toSR	500
@@ -1367,24 +1377,24 @@ thâu-khak-thiànn	thauGE khatFQ thiannDE	500
 觸嘴	tatFQ tshuiDE	250
 tak-tshuì	totFQ tshuiDE	500
 tak-tshuì	tatFQ tshuiDE	500
-摔椅摔桌	siakFQ iSQ siotFQ tohFE	1000
 摔椅摔桌	siakFQ iSQ siatFQ tohFE	1000
-siak-í-siak-toh	siakFQ iSQ siotFQ tohFE	500
+摔椅摔桌	siakFQ iSQ siotFQ tohFE	1000
 siak-í-siak-toh	siakFQ iSQ siatFQ tohFE	500
+siak-í-siak-toh	siakFQ iSQ siotFQ tohFE	500
 輕本	khimAE punSR	1000
 khin-pún	khimAE punSR	500
 棧房	tsamDQ pangGW	1000
 tsàn-pâng	tsamDQ pangGW	500
-齷齪熱	atFQ tsakFQ juahKQ	1000
 齷齪熱	otFQ tsakFQ juahKQ	1000
-ak-tsak-jua̍h	atFQ tsakFQ juahKQ	500
+齷齪熱	atFQ tsakFQ juahKQ	1000
 ak-tsak-jua̍h	otFQ tsakFQ juahKQ	500
+ak-tsak-jua̍h	atFQ tsakFQ juahKQ	500
 本埠	pumSQ pooJE	1000
 pún-pōo	pumSQ pooJE	500
-目赤	botKE tshiahFE	1000
 目赤	batKE tshiahFE	1000
-ba̍k-tshiah	botKE tshiahFE	500
+目赤	botKE tshiahFE	1000
 ba̍k-tshiah	batKE tshiahFE	500
+ba̍k-tshiah	botKE tshiahFE	500
 目睭掩	botKE tsiuAE iamSR	1000
 目睭掩	batKE tsiuAE iamSR	1000
 ba̍k-tsiu-iám	botKE tsiuAE iamSR	500
@@ -1408,10 +1418,10 @@ sio-tam-gōo	sioAE tamAE booJE	500
 大𡳞葩	tuaJE lamJE phaAQ	200
 大膦葩	tuaJE lamJE phaAQ	150
 tuā-lān-pha	tuaJE lamJE phaAQ	500
-足心願	tsiokFQ simAE buanJE	1000
 足心願	tsiopFQ simAE guanJE	1000
-tsiok-sim-guān	tsiokFQ simAE buanJE	500
+足心願	tsiokFQ simAE buanJE	1000
 tsiok-sim-guān	tsiopFQ simAE guanJE	500
+tsiok-sim-guān	tsiokFQ simAE buanJE	500
 產品	samSQ phinSR	1000
 sán-phín	samSQ phinSR	500
 音樂	imAE bakKQ	1000
@@ -1430,20 +1440,20 @@ tsuân-pōo	tsuamGE pooJE	500
 lio̍k-sio̍k	liopKE siokKQ	500
 促銷	tshiopFQ siauAQ	1000
 tshiok-siau	tshiopFQ siauAQ	500
-學者	hotKE tsiaSR	1000
 學者	hatKE tsiaSR	1000
-ha̍k-tsiá	hotKE tsiaSR	500
+學者	hotKE tsiaSR	1000
 ha̍k-tsiá	hatKE tsiaSR	500
+ha̍k-tsiá	hotKE tsiaSR	500
 樂團	gatKE thuanGW	1000
 樂團	gotKE thuanGW	1000
 ga̍k-thuân	gatKE thuanGW	500
 ga̍k-thuân	gotKE thuanGW	500
 唱片	tshionmDQ phinnDE	1000
 tshiònn-phìnn	tshionmDQ phinnDE	500
-特質	tatKE tsitFE	1000
 特質	totKE tsitFE	1000
-ta̍k-tsit	tatKE tsitFE	150
+特質	tatKE tsitFE	1000
 ta̍k-tsit	totKE tsitFE	150
+ta̍k-tsit	tatKE tsitFE	150
 東南亞	tangAE lamGE maAQ	1000
 Tang-lâm-a	tangAE lamGE maAQ	500
 東南亞	tongAE lamGE maAQ	1000
@@ -1480,10 +1490,10 @@ sio̍k-sèng	siopKE sengDE	500
 kok-sán	kopFQ sanSR	500
 身邊	simAE pinnAQ	1000
 sin-pinn	simAE pinnAQ	500
-樂章	gatKE tsiongAQ	1000
 樂章	gotKE tsiongAQ	1000
-ga̍k-tsiong	gatKE tsiongAQ	500
+樂章	gatKE tsiongAQ	1000
 ga̍k-tsiong	gotKE tsiongAQ	500
+ga̍k-tsiong	gatKE tsiongAQ	500
 特徵	tatKE tengAQ	1000
 特徵	totKE tengAQ	1000
 ta̍k-teng	tatKE tengAQ	150
@@ -1526,7 +1536,11 @@ tsuán-pòo	tsuamSQ pooDE	500
 轉播	tsuamSQ poDE	1000
 tsuán-pò	tsuamSQ poDE	200
 分佈	humAE pooDE	1000
+分布	humAE pooDE	250
 hun-pòo	humAE pooDE	500
+分佈	pumAE pooDE	1000
+分布	pumAE pooDE	250
+pun-pòo	pumAE pooDE	200
 分辨	humAE pianJE	1000
 hun-piān	humAE pianJE	500
 病變	penmJE pianDE	1000
@@ -1596,10 +1610,10 @@ sàn-pōo	samDQ pooJE	500
 tiān-pho	tiamJE phoAQ	500
 寬頻	khuamAE pinGW	1000
 khuan-pîn	khuamAE pinGW	500
-樂壇	gotKE tuannGW	1000
 樂壇	gatKE tuannGW	1000
-ga̍k-tuânn	gotKE tuannGW	500
+樂壇	gotKE tuannGW	1000
 ga̍k-tuânn	gatKE tuannGW	500
+ga̍k-tuânn	gotKE tuannGW	500
 獎品	tsionmSQ phinSR	1000
 tsiónn-phín	tsionmSQ phinSR	200
 編排	piamAE paiGW	1000
@@ -1629,6 +1643,7 @@ ta̍k-sán	tapKE sanSR	150
 ta̍k-tsióng	totKE tsiongSR	150
 ta̍k-tsióng	tatKE tsiongSR	150
 散佈	samDQ pooDE	1000
+散布	samDQ pooDE	250
 sàn-pòo	samDQ pooDE	500
 樂手	gatKE tshiuSR	1000
 樂手	gotKE tshiuSR	1000
@@ -1644,24 +1659,24 @@ sin-pān	simAE panJE	500
 uân-pī	uamGE piJE	500
 肝病	kuanmAE pennJE	1000
 kuann-pēnn	kuanmAE pennJE	500
-初學者	tshooAE hotKE tsiaSR	1000
 初學者	tshooAE hatKE tsiaSR	1000
-tshoo-ha̍k-tsiá	tshooAE hotKE tsiaSR	500
+初學者	tshooAE hotKE tsiaSR	1000
 tshoo-ha̍k-tsiá	tshooAE hatKE tsiaSR	500
+tshoo-ha̍k-tsiá	tshooAE hotKE tsiaSR	500
 軍備	kumAE piJE	1000
 kun-pī	kumAE piJE	500
 健保	kiamJE poSR	1000
 kiān-pó	kiamJE poSR	500
 審議	simSQ biJE	1000
 sím-gī	simSQ biJE	500
-學長	hotKE tionnSR	1000
 學長	hatKE tionnSR	1000
-ha̍k-tiónn	hotKE tionnSR	500
+學長	hotKE tionnSR	1000
 ha̍k-tiónn	hatKE tionnSR	500
-學長	hatKE tiongSR	1000
+ha̍k-tiónn	hotKE tionnSR	500
 學長	hotKE tiongSR	1000
-ha̍k-tióng	hatKE tiongSR	200
+學長	hatKE tiongSR	1000
 ha̍k-tióng	hotKE tiongSR	200
+ha̍k-tióng	hatKE tiongSR	200
 學說	hapKE suatFE	1000
 ha̍k-suat	hapKE suatFE	500
 辨別	piamJE piatKQ	1000
@@ -1705,10 +1720,13 @@ sok-sin	sopFQ sinAQ	500
 煎餅	tsiamAE piannSR	1000
 tsian-piánn	tsiamAE piannSR	500
 遍佈	piamDQ pooDE	1000
+遍布	piamDQ pooDE	250
 piàn-pòo	piamDQ pooDE	500
 遍佈	phiamDQ pooDE	1000
+遍布	phiamDQ pooDE	250
 phiàn-pòo	phiamDQ pooDE	200
 頒佈	pamAE pooDE	1000
+頒布	pamAE pooDE	250
 pan-pòo	pamAE pooDE	500
 獎牌	tsionmSQ paiGW	1000
 tsiónn-pâi	tsionmSQ paiGW	200
@@ -1726,10 +1744,10 @@ im-ga̍k-siann	imAE bakKE siannAQ	500
 im-ga̍k-siann	imAE gapKE siannAQ	500
 乾杯	kamAE pueAQ	1000
 kan-pue	kamAE pueAQ	500
-讀書	thatKE tsuAQ	1000
 讀書	thotKE tsuAQ	1000
-tha̍k-tsu	thatKE tsuAQ	500
+讀書	thatKE tsuAQ	1000
 tha̍k-tsu	thotKE tsuAQ	500
+tha̍k-tsu	thatKE tsuAQ	500
 規半晡	kuiAE puanmDQ pooAQ	1000
 kui-puànn-poo	kuiAE puanmDQ pooAQ	500
 經布	kinmAE pooDE	1000
@@ -1742,10 +1760,10 @@ sun-sin-pū	sunAE simAE puJE	500
 pênn-pāng	penmGE pangJE	500
 木師	bapKE saiAQ	1000
 ba̍k-sai	bapKE saiAQ	500
-木匠師	botKE tshionnJE saiAQ	1000
 木匠師	batKE tshionnJE saiAQ	1000
-ba̍k-tshiōnn-sai	botKE tshionnJE saiAQ	500
+木匠師	botKE tshionnJE saiAQ	1000
 ba̍k-tshiōnn-sai	batKE tshionnJE saiAQ	500
+ba̍k-tshiōnn-sai	botKE tshionnJE saiAQ	500
 險險仔	hiamSQ hiamSQ maSR	1000
 hiám-hiám-á	hiamSQ hiamSQ maSR	500
 賞兵	sionmSQ pengAQ	1000
@@ -1813,6 +1831,8 @@ puàn-pēnn-á	puamDQ pennJE aSR	500
 ho̍k-sím	hopKE simSR	500
 約定俗成	iokFQ tengJE siopKE sengGW	1000
 iok-tēng-sio̍k-sêng	iokFQ tengJE siopKE sengGW	500
+約定俗成	iohKE tengJE siopKE sengGW	1000
+io̍h-tēng-sio̍k-sêng	iohKE tengJE siopKE sengGW	200
 農產品	longGE samSQ phinSR	1000
 lông-sán-phín	longGE samSQ phinSR	500
 平輩	penmGE pueDE	1000
@@ -1829,16 +1849,16 @@ tsiànn-pâi	tsianmDQ paiGW	500
 tsenn-piān	tsenmAE pianJE	500
 全票	tsuamGE phioDE	1000
 tsuân-phiò	tsuamGE phioDE	500
-搧腹肚邊	siamDQ pakFQ tooSQ pinnAQ	1000
 搧腹肚邊	sianDQ patFQ tooSQ pinnAQ	1000
+搧腹肚邊	siamDQ pakFQ tooSQ pinnAQ	1000
 搧腹肚邊	sianDQ potFQ tooSQ pinnAQ	1000
-siàn-pak-tóo-pinn	siamDQ pakFQ tooSQ pinnAQ	500
 siàn-pak-tóo-pinn	sianDQ patFQ tooSQ pinnAQ	500
+siàn-pak-tóo-pinn	siamDQ pakFQ tooSQ pinnAQ	500
 siàn-pak-tóo-pinn	sianDQ potFQ tooSQ pinnAQ	500
-三角六尖	sannAE kakFQ latKE tsiamAQ	1000
 三角六尖	sannAE kakFQ lotKE tsiamAQ	1000
-sann-kak-la̍k-tsiam	sannAE kakFQ latKE tsiamAQ	500
+三角六尖	sannAE kakFQ latKE tsiamAQ	1000
 sann-kak-la̍k-tsiam	sannAE kakFQ lotKE tsiamAQ	500
+sann-kak-la̍k-tsiam	sannAE kakFQ latKE tsiamAQ	500
 溫瓶	umAE panGW	1000
 un-pân	umAE panGW	500
 囡仔古	ginSQ naSQ kooSR	1000
@@ -1851,10 +1871,10 @@ gín-á-mi̍h	ginSQ naSQ mihKQ	500
 gín-á-sńg	ginSQ naSQ sngSR	500
 囡仔話	ginSQ naSQ uaJE	1000
 gín-á-uā	ginSQ naSQ uaJE	500
-沃田	otFQ tshanGW	1000
 沃田	atFQ tshanGW	1000
-ak-tshân	otFQ tshanGW	500
+沃田	otFQ tshanGW	1000
 ak-tshân	atFQ tshanGW	500
+ak-tshân	otFQ tshanGW	500
 慢步	bamJE pooJE	1000
 bān-pōo	bamJE pooJE	500
 水捘仔	tsuiSQ tsunJE naSR	1000
@@ -1912,10 +1932,10 @@ giat-á-tsō	giatFQ laSQ tsoJE	500
 oo-lok-sim	ooAE lopFQ simAQ	500
 鴉片泡	aAE phiamDQ phaDE	1000
 a-phiàn-phà	aAE phiamDQ phaDE	500
-沃欉	otFQ tsangGW	1000
 沃欉	atFQ tsangGW	1000
-ak-tsâng	otFQ tsangGW	500
+沃欉	otFQ tsangGW	1000
 ak-tsâng	atFQ tsangGW	500
+ak-tsâng	otFQ tsangGW	500
 安佛座	amAQ putKE tseJE	1000
 an pu̍t-tsē	amAQ putKE tseJE	200
 目珠紅	botKE tsiuAQ angGW	1000
@@ -2013,12 +2033,12 @@ Ji̍t-pún-á-uā	jitKE punSQ naSQ uaJE	500
 Ji̍t-pún-á tshián-thua	jitKE punSQ naSR tshianSQ thuaAQ	500
 日本仔點聲	jitKE punSQ naSR tiamSQ siannAQ	1000
 Ji̍t-pún-á tiám-siann	jitKE punSQ naSR tiamSQ siannAQ	500
-雞角車	keAE kotFQ tshiaAQ	1000
 雞角車	keAE katFQ tshiaAQ	1000
-鷄角車	keAE kotFQ tshiaAQ	250
+雞角車	keAE kotFQ tshiaAQ	1000
 鷄角車	keAE katFQ tshiaAQ	250
-ke-kak-tshia	keAE kotFQ tshiaAQ	500
+鷄角車	keAE kotFQ tshiaAQ	250
 ke-kak-tshia	keAE katFQ tshiaAQ	500
+ke-kak-tshia	keAE kotFQ tshiaAQ	500
 驚肥	kianmAE puiGW	1000
 kiann-puî	kianmAE puiGW	500
 金玉滿堂	kimAE bekKQ muaSQ tngGW	1000
@@ -2071,42 +2091,42 @@ gam-gam-hó	gamAE bamAE hoSR	200
 o̍h-tn̂g gín-á	ohKE tngGW ginSQ naSR	500
 惡心	opFQ simAQ	1000
 ok-sim	opFQ simAQ	500
-北傳佛教	patFQ thuanGW hutKE kauDE	1000
 北傳佛教	potFQ thuanGW hutKE kauDE	1000
-pak-thuân hu̍t-kàu	patFQ thuanGW hutKE kauDE	500
+北傳佛教	patFQ thuanGW hutKE kauDE	1000
 pak-thuân hu̍t-kàu	potFQ thuanGW hutKE kauDE	500
+pak-thuân hu̍t-kàu	patFQ thuanGW hutKE kauDE	500
 北傳佛教	patFQ tshuanGW hutKE kauDE	1000
 北傳佛教	potFQ tshuanGW hutKE kauDE	1000
 pak-tshuân hu̍t-kàu	patFQ tshuanGW hutKE kauDE	200
 pak-tshuân hu̍t-kàu	potFQ tshuanGW hutKE kauDE	200
+北傳佛教	potFQ thuanGW putKE kauDE	1000
 北傳佛教	pakFQ thuamGW putKE kauDE	1000
 北傳佛教	patFQ thuanGW putKE kauDE	1000
-北傳佛教	potFQ thuanGW putKE kauDE	1000
+pak-thuân pu̍t-kàu	potFQ thuanGW putKE kauDE	150
 pak-thuân pu̍t-kàu	pakFQ thuamGW putKE kauDE	150
 pak-thuân pu̍t-kàu	patFQ thuanGW putKE kauDE	150
-pak-thuân pu̍t-kàu	potFQ thuanGW putKE kauDE	150
-北傳佛教	potFQ tshuanGW putKE kauDE	1000
-北傳佛教	patFQ tshuanGW putKE kauDE	1000
 北傳佛教	pakFQ tshuamGW putKE kauDE	1000
-pak-tshuân pu̍t-kàu	potFQ tshuanGW putKE kauDE	80
-pak-tshuân pu̍t-kàu	patFQ tshuanGW putKE kauDE	80
+北傳佛教	patFQ tshuanGW putKE kauDE	1000
+北傳佛教	potFQ tshuanGW putKE kauDE	1000
 pak-tshuân pu̍t-kàu	pakFQ tshuamGW putKE kauDE	80
+pak-tshuân pu̍t-kàu	patFQ tshuanGW putKE kauDE	80
+pak-tshuân pu̍t-kàu	potFQ tshuanGW putKE kauDE	80
 縛手	patKE tshiuSR	1000
 縛手	potKE tshiuSR	1000
 pa̍k-tshiú	patKE tshiuSR	500
 pa̍k-tshiú	potKE tshiuSR	500
-縛𧘹	patKE taiSR	1000
 縛𧘹	potKE taiSR	1000
-pa̍k-tái	patKE taiSR	500
+縛𧘹	patKE taiSR	1000
 pa̍k-tái	potKE taiSR	500
-贌食	patKE tsiahKQ	1000
+pa̍k-tái	patKE taiSR	500
 贌食	potKE tsiahKQ	1000
-pa̍k-tsia̍h	patKE tsiahKQ	500
+贌食	patKE tsiahKQ	1000
 pa̍k-tsia̍h	potKE tsiahKQ	500
-贌車	potKE tshiaAQ	1000
+pa̍k-tsia̍h	patKE tsiahKQ	500
 贌車	patKE tshiaAQ	1000
-pa̍k-tshia	potKE tshiaAQ	500
+贌車	potKE tshiaAQ	1000
 pa̍k-tshia	patKE tshiaAQ	500
+pa̍k-tshia	potKE tshiaAQ	500
 包山包海	pauAE suanmAQ pauAE haiSR	1000
 pau-suann pau-hái	pauAE suanmAQ pauAE haiSR	500
 保長伯	poSQ tionmSQ peehFE	1000
@@ -2149,10 +2169,10 @@ sak-tshia	sotFQ tshiaAQ	500
 生囝旁	sennAE kianmSQ pengGW	1000
 生囝爿	sennAE kianmSQ pengGW	250
 senn-kiánn-pêng	sennAE kianmSQ pengGW	500
-四角豆	siDQ kotFQ tauJE	1000
 四角豆	siDQ katFQ tauJE	1000
-sì-kak-tāu	siDQ kotFQ tauJE	500
+四角豆	siDQ kotFQ tauJE	1000
 sì-kak-tāu	siDQ katFQ tauJE	500
+sì-kak-tāu	siDQ kotFQ tauJE	500
 四角桌	siDQ kotFQ tohFE	1000
 四角桌	siDQ katFQ tohFE	1000
 sì-kak-toh	siDQ kotFQ tohFE	500
@@ -2179,32 +2199,32 @@ sûn-pâng	sumGE pangGW	500
 tek-sí	tepFQ siSR	500
 德士	teepFQ siSR	1000
 teek-sí	teepFQ siSR	200
-硩腹肚	teehFQ patFQ tooSR	1000
 硩腹肚	teehFQ potFQ tooSR	1000
-迮腹肚	teehFQ patFQ tooSR	250
+硩腹肚	teehFQ patFQ tooSR	1000
 迮腹肚	teehFQ potFQ tooSR	250
-笮腹肚	teehFQ patFQ tooSR	200
+迮腹肚	teehFQ patFQ tooSR	250
 笮腹肚	teehFQ potFQ tooSR	200
-teeh-pak-tóo	teehFQ patFQ tooSR	500
+笮腹肚	teehFQ patFQ tooSR	200
 teeh-pak-tóo	teehFQ potFQ tooSR	500
+teeh-pak-tóo	teehFQ patFQ tooSR	500
 店仔	tiamDQ maSR	1000
 tiàm-á	tiamDQ maSR	500
 大腹肚佛	tuaJE patFQ tooSQ hutKQ	1000
 大腹肚佛	tuaJE potFQ tooSQ hutKQ	1000
 tuā-pak-tóo-hu̍t	tuaJE patFQ tooSQ hutKQ	500
 tuā-pak-tóo-hu̍t	tuaJE potFQ tooSQ hutKQ	500
-大腹肚佛	tuaJE patFQ tooSQ putKQ	1000
 大腹肚佛	tuaJE potFQ tooSQ putKQ	1000
-tuā-pak-tóo-pu̍t	tuaJE patFQ tooSQ putKQ	200
+大腹肚佛	tuaJE patFQ tooSQ putKQ	1000
 tuā-pak-tóo-pu̍t	tuaJE potFQ tooSQ putKQ	200
+tuā-pak-tóo-pu̍t	tuaJE patFQ tooSQ putKQ	200
 讀冊音	thotKE tsheehFQ imAQ	1000
 讀冊音	thatKE tsheehFQ imAQ	1000
 tha̍k-tsheeh-im	thotKE tsheehFQ imAQ	500
 tha̍k-tsheeh-im	thatKE tsheehFQ imAQ	500
-讀冊桌	thatKE tsheehFQ tohFE	1000
 讀冊桌	thotKE tsheehFQ tohFE	1000
-tha̍k-tsheeh-toh	thatKE tsheehFQ tohFE	500
+讀冊桌	thatKE tsheehFQ tohFE	1000
 tha̍k-tsheeh-toh	thotKE tsheehFQ tohFE	500
+tha̍k-tsheeh-toh	thatKE tsheehFQ tohFE	500
 趁獎品	thanDQ tsionmSQ phinSR	1000
 thàn-tsiónn-phín	thanDQ tsionmSQ phinSR	200
 脫藍	thuaFQ lamGW	1000
@@ -2213,10 +2233,10 @@ thuat-lâm	thuaFQ lamGW	500
 uînn-phuê	uinmGE phueGW	500
 百萬富翁	pahFQ bamJE puDQ ongAQ	1000
 pah-bān-pù-ong	pahFQ bamJE puDQ ongAQ	200
-角蕉	katFQ tsioAQ	1000
 角蕉	kotFQ tsioAQ	1000
-kak-tsio	katFQ tsioAQ	500
+角蕉	katFQ tsioAQ	1000
 kak-tsio	kotFQ tsioAQ	500
+kak-tsio	katFQ tsioAQ	500
 分報紙	pumAE poDQ tsuaSR	1000
 pun-pò-tsuá	pumAE poDQ tsuaSR	500
 目沙	bapKE suaAQ	1000
@@ -2237,6 +2257,8 @@ Sòng-sû-sann-pah-siú	songDQ suGE sanmAE pahFQ siuSR	500
 Hok-tek-sû	hokFQ tepFQ suGW	500
 封神榜	hongAE simGE pongSR	1000
 Hong-sîn-póng	hongAE simGE pongSR	500
+尹潽善	umSR phooSQ sianJE	1000
+Ún Phóo-siān	umSR phooSQ sianJE	500
 囡仔步	ginSQ naSQ pooJE	1000
 gín-á-pōo	ginSQ naSQ pooJE	500
 番旁	huamAE pengGW	1000
@@ -2249,24 +2271,24 @@ tshâ-ba̍k-su	tshaGE bapKE suAQ	500
 ti̍k tia̍k iân-pit	tikKQ tiakKQ iamGE pitFE	500
 半枋磚	puanmDQ pangAE tsuinnAQ	1000
 puànn-pang-tsuinn	puanmDQ pangAE tsuinnAQ	500
-嘜頭	batKE thauGW	1000
 嘜頭	botKE thauGW	1000
+嘜頭	batKE thauGW	1000
 沃欉飼魚	atFQ tsangGE tshiJE huGW	1000
 沃欉飼魚	otFQ tsangGE tshiJE huGW	1000
 ak-tsâng-tshī-hû	atFQ tsangGE tshiJE huGW	500
 ak-tsâng-tshī-hû	otFQ tsangGE tshiJE huGW	500
 曝衫	phapKE sannAQ	1000
 pha̍k-sann	phapKE sannAQ	500
-四蕊目珠	siDQ luiSR batKE tsiuAQ	1000
 四蕊目珠	siDQ luiSR botKE tsiuAQ	1000
-sì-luí ba̍k-tsiu	siDQ luiSR batKE tsiuAQ	500
+四蕊目珠	siDQ luiSR batKE tsiuAQ	1000
 sì-luí ba̍k-tsiu	siDQ luiSR botKE tsiuAQ	500
+sì-luí ba̍k-tsiu	siDQ luiSR batKE tsiuAQ	500
 藍芠仔色	lamGE bunGE naSQ sekFE	1000
 lâm-bûn-á-sek	lamGE bunGE naSQ sekFE	500
-挼目珠	jueGW batKE tsiuAQ	1000
 挼目珠	jueGW botKE tsiuAQ	1000
-juê ba̍k-tsiu	jueGW batKE tsiuAQ	500
+挼目珠	jueGW batKE tsiuAQ	1000
 juê ba̍k-tsiu	jueGW botKE tsiuAQ	500
+juê ba̍k-tsiu	jueGW batKE tsiuAQ	500
 捽藤仔	sutFE tinGE naSR	1000
 sut tîn-á	sutFE tinGE naSR	500
 捒出去	satFE tshutFE khiDE	1000
@@ -2296,18 +2318,18 @@ ta̍k-ta̍k-gê	tatKE takKE geGW	40
 bīn-se̍k-se̍k	binJE sepKE sekKQ	500
 行房	kianmGE pangGW	1000
 kiânn-pâng	kianmGE pangGW	500
-曝佇外口	photKQ tiDE guaJE khauSR	1000
 曝佇外口	phatKQ tiDE guaJE khauSR	1000
-曝置外口	photKQ tiDE guaJE khauSR	250
+曝佇外口	photKQ tiDE guaJE khauSR	1000
 曝置外口	phatKQ tiDE guaJE khauSR	250
-pha̍k tì guā-kháu	photKQ tiDE guaJE khauSR	500
+曝置外口	photKQ tiDE guaJE khauSR	250
 pha̍k tì guā-kháu	phatKQ tiDE guaJE khauSR	500
-曝佇外口	phatKE tiJE guaJE khauSR	1000
+pha̍k tì guā-kháu	photKQ tiDE guaJE khauSR	500
 曝佇外口	photKE tiJE guaJE khauSR	1000
-曝置外口	phatKE tiJE guaJE khauSR	250
+曝佇外口	phatKE tiJE guaJE khauSR	1000
 曝置外口	photKE tiJE guaJE khauSR	250
-pha̍k-tī-guā-kháu	phatKE tiJE guaJE khauSR	200
+曝置外口	phatKE tiJE guaJE khauSR	250
 pha̍k-tī-guā-kháu	photKE tiJE guaJE khauSR	200
+pha̍k-tī-guā-kháu	phatKE tiJE guaJE khauSR	200
 逐逐日	totKE takKE jitKQ	1000
 逐逐日	tatKE takKE jitKQ	1000
 ta̍k-ta̍k-ji̍t	totKE takKE jitKQ	500
@@ -2328,10 +2350,10 @@ pa̍k tiâu-tiâu	patKQ tiauGE tiauGW	500
 pa̍k tiâu-tiâu	potKQ tiauGE tiauGW	500
 𤆬囡仔	tshuaJE ginSQ naSR	1000
 tshuā-gín-á	tshuaJE ginSQ naSR	500
-霜角茶	sngAE kotFQ teeGW	1000
 霜角茶	sngAE katFQ teeGW	1000
-sng-kak-têe	sngAE kotFQ teeGW	500
+霜角茶	sngAE kotFQ teeGW	1000
 sng-kak-têe	sngAE katFQ teeGW	500
+sng-kak-têe	sngAE kotFQ teeGW	500
 桔仔酸梅	kiatFQ laSQ suinnAE bueGW	1000
 kiat-á-suinn-buê	kiatFQ laSQ suinnAE bueGW	500
 捷足先登	tsiapKE tsiopFQ sianAE tengAQ	1000
@@ -2364,22 +2386,22 @@ phok-sim phok-miā	phopFQ simAQ phokFQ miaJE	500
 tsok-si̍t	tsopFQ sitKQ	500
 全身不遂	tsuanGE simAQ putFQ suiGW	1000
 tsuân-sin put-suî	tsuanGE simAQ putFQ suiGW	500
-六十千	latKE tsapKE tshengAQ	1000
 六十千	lotKE tsapKE tshengAQ	1000
-la̍k-tsa̍p-tsheng	latKE tsapKE tshengAQ	500
+六十千	latKE tsapKE tshengAQ	1000
 la̍k-tsa̍p-tsheng	lotKE tsapKE tshengAQ	500
-六十萬	latKE tsapKE banJE	1000
+la̍k-tsa̍p-tsheng	latKE tsapKE tshengAQ	500
 六十萬	lotKE tsapKE banJE	1000
-la̍k-tsa̍p-bān	latKE tsapKE banJE	500
+六十萬	latKE tsapKE banJE	1000
 la̍k-tsa̍p-bān	lotKE tsapKE banJE	500
-六千	latKE tshengAQ	1000
+la̍k-tsa̍p-bān	latKE tsapKE banJE	500
 六千	lotKE tshengAQ	1000
-la̍k-tsheng	latKE tshengAQ	500
+六千	latKE tshengAQ	1000
 la̍k-tsheng	lotKE tshengAQ	500
-六千萬	latKE tshengAE banJE	1000
+la̍k-tsheng	latKE tshengAQ	500
 六千萬	lotKE tshengAE banJE	1000
-la̍k-tsheng-bān	latKE tshengAE banJE	500
+六千萬	latKE tshengAE banJE	1000
 la̍k-tsheng-bān	lotKE tshengAE banJE	500
+la̍k-tsheng-bān	latKE tshengAE banJE	500
 六神無主	lapKE sinGE boGE tsuSR	1000
 la̍k-sîn-bô-tsú	lapKE sinGE boGE tsuSR	500
 媾姻房	kauAE imGE pangGW	1000
@@ -2399,10 +2421,10 @@ puànn-pang-piah	puanmDQ pangAE piahFE	500
 南北大道	lamGE potFQ tuaJE toJE	1000
 lâm-pak-tuā-tō	lamGE patFQ tuaJE toJE	500
 lâm-pak-tuā-tō	lamGE potFQ tuaJE toJE	500
-看病房	khuanmDQ pennJE pangGW	1000
 看病房	khuannDQ penmJE pangGW	1000
-khuànn-pēnn-pâng	khuanmDQ pennJE pangGW	500
+看病房	khuanmDQ pennJE pangGW	1000
 khuànn-pēnn-pâng	khuannDQ penmJE pangGW	500
+khuànn-pēnn-pâng	khuanmDQ pennJE pangGW	500
 反天反地	pengSQ thinmAQ pengSQ teJE	1000
 péng-thinn péng-tē	pengSQ thinmAQ pengSQ teJE	500
 叻沙	lapFQ saSR	1000
@@ -2411,10 +2433,10 @@ lak-sá	lapFQ saSR	500
 kat-lâng-pho	kaFQ langGE phoAQ	500
 束砂	sopFQ saAQ	1000
 sok-sa	sopFQ saAQ	500
-第六冊	teJE latKE tsheehFE	1000
 第六冊	teJE lotKE tsheehFE	1000
-tē-la̍k-tsheeh	teJE latKE tsheehFE	500
+第六冊	teJE latKE tsheehFE	1000
 tē-la̍k-tsheeh	teJE lotKE tsheehFE	500
+tē-la̍k-tsheeh	teJE latKE tsheehFE	500
 善變	siamJE pianDE	1000
 siān-piàn	siamJE pianDE	500
 單人匹馬	tanAE jimGW phitFQ maSR	1000
@@ -2435,8 +2457,7 @@ sì-kak-tn̂g-hêng	siDQ katFQ tngGE hengGW	500
 gín-á-hì	ginSQ naSQ hiDE	500
 團圓飯	thuanGE inmGE puinnJE	1000
 thuân-înn-puīnn	thuanGE inmGE puinnJE	500
-填飯	thimGE puinnJE	1000
-thîn-puīnn	thimGE puinnJE	500
+thiân-puīnn	thiamGE puinnJE	500
 多多益善	toAE toAE epFQ sianJE	1000
 to-to-ek-siān	toAE toAE epFQ sianJE	500
 媾婣房	kauAE iamGE pangGW	1000
@@ -2589,8 +2610,8 @@ thán-á	thanSQ naSR	500
 水撰渤	tsuiSQ tsuamJE paihKQ	1000
 水轉渤	tsuiSQ tsuamJE paihKQ	250
 tsuí-tsuān-pa̍ih	tsuiSQ tsuamJE paihKQ	500
-泊車	potKE tshiaAQ	1000
 泊車	patKE tshiaAQ	1000
+泊車	potKE tshiaAQ	1000
 淡汶餅	tamJE bumJE piannSR	1000
 tām-būn-piánn	tamJE bumJE piannSR	500
 漫步	bamJE pooJE	1000
@@ -2660,10 +2681,10 @@ kán-pit-jī	kamSQ pitFQ jiJE	500
 藤仔	tinGE naSR	1000
 籐仔	tinGE naSR	250
 tîn-á	tinGE naSR	500
-紅目珠	angGE botKE tsiuAQ	1000
 紅目珠	angGE batKE tsiuAQ	1000
-âng-ba̍k-tsiu	angGE botKE tsiuAQ	500
+紅目珠	angGE botKE tsiuAQ	1000
 âng-ba̍k-tsiu	angGE batKE tsiuAQ	500
+âng-ba̍k-tsiu	angGE botKE tsiuAQ	500
 縮細	sopFQ seDE	1000
 sok-sè	sopFQ seDE	500
 羊皮	ionmGE phueGW	1000
@@ -2706,10 +2727,10 @@ tîn-á-nâ	tinGE naSQ naGW	500
 sann-pin	sanmAE pinAQ	500
 裝腔作勢	tsongAE khiongAE tsopFQ seDE	1000
 tsong-khiong-tsok-sè	tsongAE khiongAE tsopFQ seDE	500
-角豆	kotFQ tauJE	1000
 角豆	katFQ tauJE	1000
-kak-tāu	kotFQ tauJE	500
+角豆	kotFQ tauJE	1000
 kak-tāu	katFQ tauJE	500
+kak-tāu	kotFQ tauJE	500
 贊作商	tsanDQ tsopFQ siongAQ	1000
 tsàn-tsok-siong	tsanDQ tsopFQ siongAQ	500
 贊作商	tsanDQ tsopFQ siangAQ	1000
@@ -2730,44 +2751,44 @@ tuínn-pún	tuinmSQ punSR	500
 Sian-pi	siamAE piAQ	500
 掃㢨仔	sauDQ konDQ naSR	1000
 sàu-kòn-á	sauDQ konDQ naSR	500
-逐斗	tatKE tauSR	1000
 逐斗	totKE tauSR	1000
-逐陡	tatKE tauSR	250
+逐斗	tatKE tauSR	1000
 逐陡	totKE tauSR	250
-ta̍k-táu	tatKE tauSR	500
+逐陡	tatKE tauSR	250
 ta̍k-táu	totKE tauSR	500
-逐逐	tatKE takKQ	1000
+ta̍k-táu	tatKE tauSR	500
 逐逐	totKE takKQ	1000
-ta̍k-ta̍k	tatKE takKQ	500
+逐逐	tatKE takKQ	1000
 ta̍k-ta̍k	totKE takKQ	500
+ta̍k-ta̍k	tatKE takKQ	500
 逐逐人	tatKE takKE langGW	1000
 逐逐人	totKE takKE langGW	1000
 ta̍k-ta̍k-lâng	tatKE takKE langGW	500
 ta̍k-ta̍k-lâng	totKE takKE langGW	500
-逐逐年	tatKE takKE niGW	1000
 逐逐年	totKE takKE niGW	1000
-ta̍k-ta̍k-nî	tatKE takKE niGW	500
+逐逐年	tatKE takKE niGW	1000
 ta̍k-ta̍k-nî	totKE takKE niGW	500
+ta̍k-ta̍k-nî	tatKE takKE niGW	500
 逐逐斗	takKE totKE tauSR	1000
-逐逐斗	takKE tatKE tauSR	1000
 逐逐斗	tatKE takKE tauSR	1000
 逐逐斗	totKE takKE tauSR	1000
+逐逐斗	takKE tatKE tauSR	1000
 逐逐陡	takKE totKE tauSR	250
-逐逐陡	takKE tatKE tauSR	250
 逐逐陡	tatKE takKE tauSR	250
 逐逐陡	totKE takKE tauSR	250
+逐逐陡	takKE tatKE tauSR	250
 ta̍k-ta̍k-táu	takKE totKE tauSR	500
-ta̍k-ta̍k-táu	takKE tatKE tauSR	500
 ta̍k-ta̍k-táu	tatKE takKE tauSR	500
 ta̍k-ta̍k-táu	totKE takKE tauSR	500
-逐逐擺	totKE takKE paiSR	1000
+ta̍k-ta̍k-táu	takKE tatKE tauSR	500
 逐逐擺	tatKE takKE paiSR	1000
-ta̍k-ta̍k-pái	totKE takKE paiSR	500
+逐逐擺	totKE takKE paiSR	1000
 ta̍k-ta̍k-pái	tatKE takKE paiSR	500
-逐逐暗	tatKE takKE amDE	1000
+ta̍k-ta̍k-pái	totKE takKE paiSR	500
 逐逐暗	totKE takKE amDE	1000
-ta̍k-ta̍k-àm	tatKE takKE amDE	500
+逐逐暗	tatKE takKE amDE	1000
 ta̍k-ta̍k-àm	totKE takKE amDE	500
+ta̍k-ta̍k-àm	tatKE takKE amDE	500
 進房	tsimDQ pangGW	1000
 tsìn-pâng	tsimDQ pangGW	500
 金熠熠	kimAE siapKE siakKQ	1000
@@ -2827,22 +2848,22 @@ hâm-tsín-pêeng	hamGE tsimSQ peengGW	500
 uînn-pēnn	uinmGE pennJE	500
 黃薑飯	uinnGE kionmAE puinnJE	1000
 uînn-kionn-puīnn	uinnGE kionmAE puinnJE	500
-六十	latKE tsapKQ	1000
 六十	lotKE tsapKQ	1000
-la̍k-tsa̍p	latKE tsapKQ	500
+六十	latKE tsapKQ	1000
 la̍k-tsa̍p	lotKE tsapKQ	500
+la̍k-tsa̍p	latKE tsapKQ	500
 六十	liopKE sipKQ	1000
 lio̍k-si̍p	liopKE sipKQ	200
-六十一	latKE tsapKE itFE	1000
 六十一	lotKE tsapKE itFE	1000
-la̍k-tsa̍p-it	latKE tsapKE itFE	500
+六十一	latKE tsapKE itFE	1000
 la̍k-tsa̍p-it	lotKE tsapKE itFE	500
+la̍k-tsa̍p-it	latKE tsapKE itFE	500
 六十一	liopKE sipKE itFE	1000
 lio̍k-si̍p-it	liopKE sipKE itFE	200
-六十七	latKE tsapKE tshitFE	1000
 六十七	lotKE tsapKE tshitFE	1000
-la̍k-tsa̍p-tshit	latKE tsapKE tshitFE	500
+六十七	latKE tsapKE tshitFE	1000
 la̍k-tsa̍p-tshit	lotKE tsapKE tshitFE	500
+la̍k-tsa̍p-tshit	latKE tsapKE tshitFE	500
 六十七	liopKE sipKE tshitFE	1000
 lio̍k-si̍p-tshit	liopKE sipKE tshitFE	200
 六十七	latKE tsapKE tshytFE	1000
@@ -2857,16 +2878,16 @@ la̍k-tsa̍p-sann	lotKE tsapKE sannAQ	500
 la̍k-tsa̍p-sann	latKE tsapKE sannAQ	500
 六十三	liopKE sipKE samAQ	1000
 lio̍k-si̍p-sam	liopKE sipKE samAQ	200
-六十九	latKE tsapKE kauSR	1000
 六十九	lotKE tsapKE kauSR	1000
-la̍k-tsa̍p-káu	latKE tsapKE kauSR	500
+六十九	latKE tsapKE kauSR	1000
 la̍k-tsa̍p-káu	lotKE tsapKE kauSR	500
+la̍k-tsa̍p-káu	latKE tsapKE kauSR	500
 六十九	liopKE sipKE kiuSR	1000
 lio̍k-si̍p-kiú	liopKE sipKE kiuSR	200
-六十二	lotKE tsapKE jiJE	1000
 六十二	latKE tsapKE jiJE	1000
-la̍k-tsa̍p-jī	lotKE tsapKE jiJE	500
+六十二	lotKE tsapKE jiJE	1000
 la̍k-tsa̍p-jī	latKE tsapKE jiJE	500
+la̍k-tsa̍p-jī	lotKE tsapKE jiJE	500
 六十二	liopKE sipKE jiJE	1000
 lio̍k-si̍p-jī	liopKE sipKE jiJE	200
 六十五	lotKE tsapKE gooJE	1000
@@ -2875,22 +2896,22 @@ la̍k-tsa̍p-gōo	lotKE tsapKE gooJE	500
 la̍k-tsa̍p-gōo	latKE tsapKE gooJE	500
 六十五	liopKE sipKE ngooSR	1000
 lio̍k-si̍p-ngóo	liopKE sipKE ngooSR	200
-六十八	latKE tsapKE pehFE	1000
 六十八	lotKE tsapKE pehFE	1000
-la̍k-tsa̍p-peh	latKE tsapKE pehFE	500
+六十八	latKE tsapKE pehFE	1000
 la̍k-tsa̍p-peh	lotKE tsapKE pehFE	500
+la̍k-tsa̍p-peh	latKE tsapKE pehFE	500
 六十八	liopKE sipKE patFE	1000
 lio̍k-si̍p-pat	liopKE sipKE patFE	200
-六十六	latKE tsapKE lakKQ	1000
 六十六	lotKE tsapKE lakKQ	1000
-la̍k-tsa̍p-la̍k	latKE tsapKE lakKQ	500
+六十六	latKE tsapKE lakKQ	1000
 la̍k-tsa̍p-la̍k	lotKE tsapKE lakKQ	500
+la̍k-tsa̍p-la̍k	latKE tsapKE lakKQ	500
 六十六	liopKE sipKE liokKQ	1000
 lio̍k-si̍p-lio̍k	liopKE sipKE liokKQ	200
-六十四	lotKE tsapKE siDE	1000
 六十四	latKE tsapKE siDE	1000
-la̍k-tsa̍p-sì	lotKE tsapKE siDE	500
+六十四	lotKE tsapKE siDE	1000
 la̍k-tsa̍p-sì	latKE tsapKE siDE	500
+la̍k-tsa̍p-sì	lotKE tsapKE siDE	500
 六十四	liopKE sipKE suDE	1000
 lio̍k-si̍p-sù	liopKE sipKE suDE	200
 六成	lapKE siannGW	1000
@@ -2907,24 +2928,24 @@ tāi-kat-lāi-sī	taiJE kaFQ laiJE siJE	500
 tuā-ha̍k-seng	tuaJE hapKE sengAQ	500
 晚報	buamSQ poDE	1000
 buán-pò	buamSQ poDE	500
-無得頂	mouGW totKQ tengGW	1000
 無得頂	mouGW tatKQ tengGW	1000
-môu ta̍k têng	mouGW totKQ tengGW	500
+無得頂	mouGW totKQ tengGW	1000
 môu ta̍k têng	mouGW tatKQ tengGW	500
-無得頂	mouGW totLR tengGW	1000
+môu ta̍k têng	mouGW totKQ tengGW	500
 無得頂	mouGW tatLR tengGW	1000
-môu ta̋k têng	mouGW totLR tengGW	200
+無得頂	mouGW totLR tengGW	1000
 môu ta̋k têng	mouGW tatLR tengGW	200
+môu ta̋k têng	mouGW totLR tengGW	200
 纔仔	tsamGE maSR	1000
 tsâm-á	tsamGE maSR	500
 錢包	tsinmGE pauAQ	1000
 tsînn-pau	tsinmGE pauAQ	500
 平平蹛	penmGE pennGE tuaDE	1000
 pênn-pênn-tuà	penmGE pennGE tuaDE	500
-逐逐暝	totKE takKE meeGW	1000
 逐逐暝	tatKE takKE meeGW	1000
-ta̍k-ta̍k-mêe	totKE takKE meeGW	500
+逐逐暝	totKE takKE meeGW	1000
 ta̍k-ta̍k-mêe	tatKE takKE meeGW	500
+ta̍k-ta̍k-mêe	totKE takKE meeGW	500
 逐逐項	tatKE takKE hangJE	1000
 逐逐項	totKE takKE hangJE	1000
 ta̍k-ta̍k-hāng	tatKE takKE hangJE	500
@@ -2935,14 +2956,14 @@ ha̍k-seng-tshia	hapKE sengAE tshiaAQ	500
 六七个	latKE tshitFQ leGW	1000
 la̍k-tshit-lê	lotKE tshitFQ leGW	500
 la̍k-tshit-lê	latKE tshitFQ leGW	500
-六七个	lotKE tshitFQ eGW	1000
 六七个	latKE tshitFQ eGW	1000
-la̍k-tshit-ê	lotKE tshitFQ eGW	200
+六七个	lotKE tshitFQ eGW	1000
 la̍k-tshit-ê	latKE tshitFQ eGW	200
-六七个	lotKE tshytFQ leGW	1000
+la̍k-tshit-ê	lotKE tshitFQ eGW	200
 六七个	latKE tshytFQ leGW	1000
-la̍k-tshyt-lê	lotKE tshytFQ leGW	150
+六七个	lotKE tshytFQ leGW	1000
 la̍k-tshyt-lê	latKE tshytFQ leGW	150
+la̍k-tshyt-lê	lotKE tshytFQ leGW	150
 六七个	lotKE tshytFQ eGW	1000
 六七个	latKE tshytFQ eGW	1000
 la̍k-tshyt-ê	lotKE tshytFQ eGW	80
@@ -3005,10 +3026,10 @@ sin-pán	simAE panSR	500
 bô-kam-guān	boGE kamAE buanJE	500
 食傷飽	tsiahKQ sionmAE paSR	1000
 tsia̍h sionn-pá	tsiahKQ sionmAE paSR	500
-腹肚疼	patFQ tooSQ thiannDE	1000
 腹肚疼	potFQ tooSQ thiannDE	1000
-pak-tóo-thiànn	patFQ tooSQ thiannDE	500
+腹肚疼	patFQ tooSQ thiannDE	1000
 pak-tóo-thiànn	potFQ tooSQ thiannDE	500
+pak-tóo-thiànn	patFQ tooSQ thiannDE	500
 儖儳阿解	laGE samGE maAE kaiSR	1000
 儖儳雅解	laGE samGE maAE kaiSR	250
 lâ-sâm-a-kái	laGE samGE maAE kaiSR	500
@@ -3054,14 +3075,14 @@ bô-lān-pha	boGE lamJE phaAQ	500
 ū-lān-pha	uJE lamJE phaAQ	500
 蠍仔	giatFQ laSR	1000
 giat-á	giatFQ laSR	500
-六叉路	lotKE tsheAE looJE	1000
 六叉路	latKE tsheAE looJE	1000
-La̍k-tshe-lōo	lotKE tsheAE looJE	500
+六叉路	lotKE tsheAE looJE	1000
 La̍k-tshe-lōo	latKE tsheAE looJE	500
-六條路	lotKE tiauGE looJE	1000
+La̍k-tshe-lōo	lotKE tsheAE looJE	500
 六條路	latKE tiauGE looJE	1000
-La̍k-tiâu-lōo	lotKE tiauGE looJE	500
+六條路	lotKE tiauGE looJE	1000
 La̍k-tiâu-lōo	latKE tiauGE looJE	500
+La̍k-tiâu-lōo	lotKE tiauGE looJE	500
 四角井	siDQ kotFQ tsennSR	1000
 四角井	siDQ katFQ tsennSR	1000
 Sì-kak-tsénn	siDQ kotFQ tsennSR	500
@@ -3111,10 +3132,10 @@ tsiânn phái	tsianmGW phaiSR	200
 六點	latKE tiamSR	1000
 la̍k-tiám	lotKE tiamSR	500
 la̍k-tiám	latKE tiamSR	500
-六點半	lotKE tiamSQ puannDE	1000
 六點半	latKE tiamSQ puannDE	1000
-la̍k-tiám-puànn	lotKE tiamSQ puannDE	500
+六點半	lotKE tiamSQ puannDE	1000
 la̍k-tiám-puànn	latKE tiamSQ puannDE	500
+la̍k-tiám-puànn	lotKE tiamSQ puannDE	500
 𠢕反變	gauGE huamSQ pianDE	1000
 gâu-huán-piàn	gauGE huamSQ pianDE	500
 祖先牌	tsooSQ siamAE paiGW	1000
@@ -3177,10 +3198,10 @@ tiān-puīnn-ue	tiamJE puinnJE ueAQ	500
 tēnn-lān-pha	tennJE lamJE phaAQ	500
 噴芳	phumDQ phangAQ	1000
 phùn-phang	phumDQ phangAQ	500
-無確切	boGE khotFQ tshiatFE	1000
 無確切	boGE khatFQ tshiatFE	1000
-bô-khak-tshiat	boGE khotFQ tshiatFE	500
+無確切	boGE khotFQ tshiatFE	1000
 bô-khak-tshiat	boGE khatFQ tshiatFE	500
+bô-khak-tshiat	boGE khotFQ tshiatFE	500
 慢仔久	banJE naSQ kuSR	1000
 bān-á-kú	banJE naSQ kuSR	500
 平安批	pengGE amAE pheAQ	1000
@@ -3302,10 +3323,10 @@ ba̍k-thóo-luî	botKE thooSQ luiGW	500
 ba̍k-thóo-luî	batKE thooSQ luiGW	500
 贏票	ianmGE phioDE	1000
 iânn-phiò	ianmGE phioDE	500
-縛頭毛	potKE thauGE mooGW	1000
 縛頭毛	patKE thauGE mooGW	1000
-pa̍k-thâu-môo	potKE thauGE mooGW	500
+縛頭毛	potKE thauGE mooGW	1000
 pa̍k-thâu-môo	patKE thauGE mooGW	500
+pa̍k-thâu-môo	potKE thauGE mooGW	500
 顧囡仔	kooDQ ginSQ naSR	1000
 kòo-gín-á	kooDQ ginSQ naSR	500
 日本仔厝	jitKE punSQ naSQ tshuDE	1000
@@ -3321,16 +3342,16 @@ pa̍k-pak-tóo	pakKE potFQ tooSR	500
 tsia̍h-puânn-pinn	tsiahKE puanmGE pinnAQ	500
 盤邊	puanmGE pinnAQ	1000
 puânn-pinn	puanmGE pinnAQ	500
-讀冊聲	thotKE tsheehFQ siannAQ	1000
 讀冊聲	thatKE tsheehFQ siannAQ	1000
-tha̍k-tsheeh-siann	thotKE tsheehFQ siannAQ	500
+讀冊聲	thotKE tsheehFQ siannAQ	1000
 tha̍k-tsheeh-siann	thatKE tsheehFQ siannAQ	500
-眽牢	matKQ tiauGW	1000
+tha̍k-tsheeh-siann	thotKE tsheehFQ siannAQ	500
 眽牢	motKQ tiauGW	1000
-㧅牢	matKQ tiauGW	250
+眽牢	matKQ tiauGW	1000
 㧅牢	motKQ tiauGW	250
-ma̍k--tiâu	matKQ tiauGW	500
+㧅牢	matKQ tiauGW	250
 ma̍k--tiâu	motKQ tiauGW	500
+ma̍k--tiâu	matKQ tiauGW	500
 眽死	mapKQ siSR	1000
 㧅死	mapKQ siSR	250
 ma̍k--sí	mapKQ siSR	500
@@ -3338,10 +3359,10 @@ ma̍k--sí	mapKQ siSR	500
 臭嘜頭	tshauDQ batKE thauGW	1000
 tshàu-ba̍k-thâu	tshauDQ botKE thauGW	500
 tshàu-ba̍k-thâu	tshauDQ batKE thauGW	500
-逐逐間	totKE takKE kengAQ	1000
 逐逐間	tatKE takKE kengAQ	1000
-ta̍k-ta̍k-keng	totKE takKE kengAQ	500
+逐逐間	totKE takKE kengAQ	1000
 ta̍k-ta̍k-keng	tatKE takKE kengAQ	500
+ta̍k-ta̍k-keng	totKE takKE kengAQ	500
 逐逐位	tatKE takKE uiJE	1000
 逐逐位	totKE takKE uiJE	1000
 ta̍k-ta̍k-uī	tatKE takKE uiJE	500
@@ -3350,54 +3371,54 @@ ta̍k-ta̍k-uī	totKE takKE uiJE	500
 逐逐俔	totKE takKE khianSR	1000
 ta̍k-ta̍k-khián	tatKE takKE khianSR	500
 ta̍k-ta̍k-khián	totKE takKE khianSR	500
-逐逐隻	takKE tatKE tsiahFE	1000
 逐逐隻	totKE takKE tsiahFE	1000
 逐逐隻	tatKE takKE tsiahFE	1000
+逐逐隻	takKE tatKE tsiahFE	1000
 逐逐隻	takKE totKE tsiahFE	1000
-ta̍k-ta̍k-tsiah	takKE tatKE tsiahFE	500
 ta̍k-ta̍k-tsiah	totKE takKE tsiahFE	500
 ta̍k-ta̍k-tsiah	tatKE takKE tsiahFE	500
+ta̍k-ta̍k-tsiah	takKE tatKE tsiahFE	500
 ta̍k-ta̍k-tsiah	takKE totKE tsiahFE	500
-逐隻	tatKE tsiahFE	1000
 逐隻	totKE tsiahFE	1000
-ta̍k-tsiah	tatKE tsiahFE	500
+逐隻	tatKE tsiahFE	1000
 ta̍k-tsiah	totKE tsiahFE	500
+ta̍k-tsiah	tatKE tsiahFE	500
 逐早	tatKE tsaSR	1000
 逐早	totKE tsaSR	1000
 ta̍k-tsá	tatKE tsaSR	500
 ta̍k-tsá	totKE tsaSR	500
-逐晝	totKE tauDE	1000
 逐晝	tatKE tauDE	1000
-ta̍k-tàu	totKE tauDE	500
+逐晝	totKE tauDE	1000
 ta̍k-tàu	tatKE tauDE	500
-逐逐早	totKE takKE tsaSR	1000
+ta̍k-tàu	totKE tauDE	500
 逐逐早	takKE tatKE tsaSR	1000
-逐逐早	takKE totKE tsaSR	1000
 逐逐早	tatKE takKE tsaSR	1000
-ta̍k-ta̍k-tsá	totKE takKE tsaSR	500
+逐逐早	totKE takKE tsaSR	1000
+逐逐早	takKE totKE tsaSR	1000
 ta̍k-ta̍k-tsá	takKE tatKE tsaSR	500
-ta̍k-ta̍k-tsá	takKE totKE tsaSR	500
 ta̍k-ta̍k-tsá	tatKE takKE tsaSR	500
+ta̍k-ta̍k-tsá	totKE takKE tsaSR	500
+ta̍k-ta̍k-tsá	takKE totKE tsaSR	500
 逐逐早	tahKE tatKE tsaSR	1000
 逐逐早	tahKE totKE tsaSR	1000
 ta̍h-ta̍k-tsá	tahKE tatKE tsaSR	200
 ta̍h-ta̍k-tsá	tahKE totKE tsaSR	200
-逐逐晝	takKE totKE tauDE	1000
 逐逐晝	takKE tatKE tauDE	1000
-逐逐晝	tatKE takKE tauDE	1000
 逐逐晝	totKE takKE tauDE	1000
-ta̍k-ta̍k-tàu	takKE totKE tauDE	500
+逐逐晝	tatKE takKE tauDE	1000
+逐逐晝	takKE totKE tauDE	1000
 ta̍k-ta̍k-tàu	takKE tatKE tauDE	500
-ta̍k-ta̍k-tàu	tatKE takKE tauDE	500
 ta̍k-ta̍k-tàu	totKE takKE tauDE	500
+ta̍k-ta̍k-tàu	tatKE takKE tauDE	500
+ta̍k-ta̍k-tàu	takKE totKE tauDE	500
 逐逐晝	tahKE tatKE tauDE	1000
 逐逐晝	tahKE totKE tauDE	1000
 ta̍h-ta̍k-tàu	tahKE tatKE tauDE	200
 ta̍h-ta̍k-tàu	tahKE totKE tauDE	200
-摔錢	siotFQ tsinnGW	1000
 摔錢	siatFQ tsinnGW	1000
-siak-tsînn	siotFQ tsinnGW	500
+摔錢	siotFQ tsinnGW	1000
 siak-tsînn	siatFQ tsinnGW	500
+siak-tsînn	siotFQ tsinnGW	500
 傷否	sionmAE phainnSR	1000
 傷歹	sionmAE phainnSR	250
 sionn-pháinn	sionmAE phainnSR	500
@@ -3410,12 +3431,19 @@ tshenn-phuê-tsheeh	tshenmAE phueGE tsheehFE	500
 uînn-phuê-tsheeh	uinmGE phueGE tsheehFE	500
 含我	kamGW buaSR	1000
 kâm guá	kamGW buaSR	200
+亂拍	luamJE phahFE	1000
+luān-phah	luamJE phahFE	500
+賰飯	tshumAE puinnJE	1000
+tshun-puīnn	tshumAE puinnJE	500
+否否	phainmSQ phainnSR	1000
+歹歹	phainmSQ phainnSR	250
+pháinn-pháinn	phainmSQ phainnSR	500
 罕薄	hamSQ pohKQ	1000
 hán-po̍h	hamSQ pohKQ	500
-洓喙	tshiotKE tshuiDE	1000
 洓喙	tshiatKE tshuiDE	1000
-tshia̍k-tshuì	tshiotKE tshuiDE	500
+洓喙	tshiotKE tshuiDE	1000
 tshia̍k-tshuì	tshiatKE tshuiDE	500
+tshia̍k-tshuì	tshiotKE tshuiDE	500
 變胚	piamDQ phueAQ	1000
 piàn-phue	piamDQ phueAQ	500
 轉胚	tuinmSQ phueAQ	1000
@@ -3424,10 +3452,10 @@ tuínn-phue	tuinmSQ phueAQ	500
 tshan-pâi	tshamAE paiGW	500
 平平樣	penmGE pennGE ionnJE	1000
 pênn-pênn-iōnn	penmGE pennGE ionnJE	500
-目睭拍鳥	botKE tsiuAQ phahFQ tsiauSR	1000
 目睭拍鳥	batKE tsiuAQ phahFQ tsiauSR	1000
-ba̍k-tsiu phah-tsiáu	botKE tsiuAQ phahFQ tsiauSR	500
+目睭拍鳥	botKE tsiuAQ phahFQ tsiauSR	1000
 ba̍k-tsiu phah-tsiáu	batKE tsiuAQ phahFQ tsiauSR	500
+ba̍k-tsiu phah-tsiáu	botKE tsiuAQ phahFQ tsiauSR	500
 食飯房	tsiahKE puinmJE pangGW	1000
 tsia̍h-puīnn-pâng	tsiahKE puinmJE pangGW	500
 正版	tsianmDQ panSR	1000
@@ -3440,19 +3468,21 @@ ham-khak-tsháu	hamAE khatFQ tshauSR	500
 ham-khak-tsháu	hamAE khotFQ tshauSR	500
 國姓爺	kopFQ sengDQ iaGW	1000
 Kok-sèng-iâ	kopFQ sengDQ iaGW	500
-贌菜	patKE tshaiDE	1000
 贌菜	potKE tshaiDE	1000
-pa̍k-tshài	patKE tshaiDE	500
+贌菜	patKE tshaiDE	1000
 pa̍k-tshài	potKE tshaiDE	500
+pa̍k-tshài	patKE tshaiDE	500
 縛死	papKQ siSR	1000
 pa̍k--sí	papKQ siSR	500
 否掰	phainmSQ pueSR	1000
 歹掰	phainmSQ pueSR	250
 pháinn-pué	phainmSQ pueSR	500
-讀冊館	thatKE tsheehFQ kuanSR	1000
 讀冊館	thotKE tsheehFQ kuanSR	1000
-tha̍k-tsheeh-kuán	thatKE tsheehFQ kuanSR	500
+讀冊館	thatKE tsheehFQ kuanSR	1000
+讀冊舘	thotKE tsheehFQ kuanSR	200
+讀冊舘	thatKE tsheehFQ kuanSR	200
 tha̍k-tsheeh-kuán	thotKE tsheehFQ kuanSR	500
+tha̍k-tsheeh-kuán	thatKE tsheehFQ kuanSR	500
 天父	thinmAE peeJE	1000
 thinn-pēe	thinmAE peeJE	500
 無正派	boGE tsianmDQ phaiDE	1000
@@ -3494,18 +3524,18 @@ ba̍k-tsiu-bué	botKE tsiuAE bueSR	500
 目珠前	batKE tsiuAQ tsengGW	1000
 ba̍k-tsiu tsêng	botKE tsiuAQ tsengGW	500
 ba̍k-tsiu tsêng	batKE tsiuAQ tsengGW	500
-目珠赤	batKE tsiuAQ tshiahFE	1000
 目珠赤	botKE tsiuAQ tshiahFE	1000
-ba̍k-tsiu tshiah	batKE tsiuAQ tshiahFE	500
+目珠赤	batKE tsiuAQ tshiahFE	1000
 ba̍k-tsiu tshiah	botKE tsiuAQ tshiahFE	500
+ba̍k-tsiu tshiah	batKE tsiuAQ tshiahFE	500
 目珠空	batKE tsiuAE khongSR	1000
 目珠空	botKE tsiuAE khongSR	1000
 ba̍k-tsiu-khóng	batKE tsiuAE khongSR	500
 ba̍k-tsiu-khóng	botKE tsiuAE khongSR	500
-目珠箍	botKE tsiuAE khooAQ	1000
 目珠箍	batKE tsiuAE khooAQ	1000
-ba̍k-tsiu-khoo	botKE tsiuAE khooAQ	500
+目珠箍	botKE tsiuAE khooAQ	1000
 ba̍k-tsiu-khoo	batKE tsiuAE khooAQ	500
+ba̍k-tsiu-khoo	botKE tsiuAE khooAQ	500
 目珠臼	botKE tsiuAE khuJE	1000
 目珠臼	batKE tsiuAE khuJE	1000
 ba̍k-tsiu-khū	botKE tsiuAE khuJE	500
@@ -3514,28 +3544,28 @@ ba̍k-tsiu-khū	batKE tsiuAE khuJE	500
 目珠金	botKE tsiuAQ kimAQ	1000
 ba̍k-tsiu kim	batKE tsiuAQ kimAQ	500
 ba̍k-tsiu kim	botKE tsiuAQ kimAQ	500
-目珠墘	botKE tsiuAE kinnGW	1000
 目珠墘	batKE tsiuAE kinnGW	1000
-ba̍k-tsiu-kînn	botKE tsiuAE kinnGW	500
+目珠墘	botKE tsiuAE kinnGW	1000
 ba̍k-tsiu-kînn	batKE tsiuAE kinnGW	500
-目珠利	botKE tsiuAQ laiJE	1000
+ba̍k-tsiu-kînn	botKE tsiuAE kinnGW	500
 目珠利	batKE tsiuAQ laiJE	1000
-ba̍k-tsiu lāi	botKE tsiuAQ laiJE	500
+目珠利	botKE tsiuAQ laiJE	1000
 ba̍k-tsiu lāi	batKE tsiuAQ laiJE	500
-目珠碗	botKE tsiuAE uannSR	1000
+ba̍k-tsiu lāi	botKE tsiuAQ laiJE	500
 目珠碗	batKE tsiuAE uannSR	1000
-ba̍k-tsiu-uánn	botKE tsiuAE uannSR	500
+目珠碗	botKE tsiuAE uannSR	1000
 ba̍k-tsiu-uánn	batKE tsiuAE uannSR	500
-目珠神	batKE tsiuAE sinGW	1000
+ba̍k-tsiu-uánn	botKE tsiuAE uannSR	500
 目珠神	botKE tsiuAE sinGW	1000
-ba̍k-tsiu-sîn	batKE tsiuAE sinGW	500
+目珠神	batKE tsiuAE sinGW	1000
 ba̍k-tsiu-sîn	botKE tsiuAE sinGW	500
-目珠巡	botKE tsiuAE sunGW	1000
+ba̍k-tsiu-sîn	batKE tsiuAE sinGW	500
 目珠巡	batKE tsiuAE sunGW	1000
-目珠皴	botKE tsiuAE sunGW	250
+目珠巡	botKE tsiuAE sunGW	1000
 目珠皴	batKE tsiuAE sunGW	250
-ba̍k-tsiu-sûn	botKE tsiuAE sunGW	500
+目珠皴	botKE tsiuAE sunGW	250
 ba̍k-tsiu-sûn	batKE tsiuAE sunGW	500
+ba̍k-tsiu-sûn	botKE tsiuAE sunGW	500
 目珠疼	botKE tsiuAE thiannDE	1000
 目珠疼	batKE tsiuAE thiannDE	1000
 ba̍k-tsiu-thiànn	botKE tsiuAE thiannDE	500
@@ -3557,14 +3587,14 @@ ba̍k-sái-lâu	bapKE saiSQ lauGW	500
 ba̍k-sat-tsháu	bapKE satFQ tshauSR	500
 目色利	bapKE sekFE laiJE	1000
 ba̍k-sek lāi	bapKE sekFE laiJE	500
-墨斗魚	batKE tauSQ huGW	1000
 墨斗魚	botKE tauSQ huGW	1000
-ba̍k-táu-hû	batKE tauSQ huGW	500
+墨斗魚	batKE tauSQ huGW	1000
 ba̍k-táu-hû	botKE tauSQ huGW	500
-目地無	batKE teJE boGW	1000
+ba̍k-táu-hû	batKE tauSQ huGW	500
 目地無	botKE teJE boGW	1000
-ba̍k-tē-bô	batKE teJE boGW	500
+目地無	batKE teJE boGW	1000
 ba̍k-tē-bô	botKE teJE boGW	500
+ba̍k-tē-bô	batKE teJE boGW	500
 目頭金	batKE thauGE kimAQ	1000
 目頭金	botKE thauGE kimAQ	1000
 ba̍k-thâu-kim	batKE thauGE kimAQ	500
@@ -3577,48 +3607,138 @@ ban-á-kiánn	banAE naSQ kiannSR	500
 bêng-sìn-phiàn	bengGE simDQ phianDE	500
 明信片	bengGE simDQ phinnDE	1000
 bêng-sìn-phìnn	bengGE simDQ phinnDE	200
+民房	bimGE pangGW	1000
+bîn-pâng	bimGE pangGW	500
+民兵	bimGE pengAQ	1000
+bîn-peng	bimGE pengAQ	500
 面反青	bimJE pengSQ tshennAQ	1000
 bīn-péng-tshenn	bimJE pengSQ tshennAQ	200
-無目地	boGE batKE teJE	1000
+面部	bimJE pooJE	1000
+bīn-pōo	bimJE pooJE	500
 無目地	boGE botKE teJE	1000
-bô-ba̍k-tē	boGE batKE teJE	500
+無目地	boGE batKE teJE	1000
 bô-ba̍k-tē	boGE botKE teJE	500
+bô-ba̍k-tē	boGE batKE teJE	500
+木箱	bopKE sionnAQ	1000
+bo̍k-sionn	bopKE sionnAQ	500
+殘暴	tsamGE poJE	1000
+tsân-pō	tsamGE poJE	500
+積雪	tsepFQ sehFE	1000
+tsek-seh	tsepFQ sehFE	500
+積善	tsepFQ sianJE	1000
+tsek-siān	tsepFQ sianJE	500
+積沙	tsepFQ suaAQ	1000
+tsek-sua	tsepFQ suaAQ	500
 井邊	tsenmSQ pinnAQ	1000
 tsénn-pinn	tsenmSQ pinnAQ	500
 正確性	tsengDQ khapFQ sengDE	1000
 tsèng-khak-sèng	tsengDQ khapFQ sengDE	500
 爭霸	tsenmAE paDE	1000
 tsenn-pà	tsenmAE paDE	200
+鑿井	tshotKE tsennSR	1000
+鑿井	tshatKE tsennSR	1000
+tsha̍k-tsénn	tshotKE tsennSR	500
+tsha̍k-tsénn	tshatKE tsennSR	500
+參議院	tshamAE biJE innJE	1000
+tsham-gī-īnn	tshamAE biJE innJE	500
+臭賤婢	tshauDQ tsiamJE piJE	1000
+tshàu-tsiān-pī	tshauDQ tsiamJE piJE	500
+刺激性	tshiDQ kepFQ sengDE	1000
+tshì-kek-sèng	tshiDQ kepFQ sengDE	500
 飼囝飯	tshiJE kianmSQ puinnJE	1000
 tshī-kiánn-puīnn	tshiJE kianmSQ puinnJE	500
-食目珠	tsiahKE botKE tsiuAQ	1000
+淺薄	tshiamSQ pohKQ	1000
+tshián-po̍h	tshiamSQ pohKQ	500
+親朋	tshimAE pengGW	1000
+tshin-pêng	tshimAE pengGW	500
+寸步	tshumDQ pooJE	1000
+tshùn-pōo	tshumDQ pooJE	500
 食目珠	tsiahKE batKE tsiuAQ	1000
-tsia̍h-ba̍k-tsiu	tsiahKE botKE tsiuAQ	500
+食目珠	tsiahKE botKE tsiuAQ	1000
 tsia̍h-ba̍k-tsiu	tsiahKE batKE tsiuAQ	500
+tsia̍h-ba̍k-tsiu	tsiahKE botKE tsiuAQ	500
+瞻仰	tsiamAE biongSR	1000
+tsiam-gióng	tsiamAE biongSR	500
+剪票	tsiamSQ phioDE	1000
+tsián-phiò	tsiamSQ phioDE	500
+剪報	tsiamSQ poDE	1000
+tsián-pò	tsiamSQ poDE	500
 餞別	tsiamDQ piatKQ	1000
 tsiàn-pia̍t	tsiamDQ piatKQ	500
+進逼	tsimDQ pekFE	1000
+tsìn-pek	tsimDQ pekFE	500
+錢幣	tsinmGE peDE	1000
+tsînn-pè	tsinmGE peDE	500
 齷齪火	otFQ tsakFQ hueSR	1000
 齷齪火	atFQ tsakFQ hueSR	1000
 ak-tsak-hué	otFQ tsakFQ hueSR	500
 ak-tsak-hué	atFQ tsakFQ hueSR	500
+祝詞	tsiopFQ suGW	1000
+tsiok-sû	tsiopFQ suGW	500
+爵士	tsiopFQ suJE	1000
+tsiok-sū	tsiopFQ suJE	500
+磚棚	tsuinmAE pennGW	1000
+tsuinn-pênn	tsuinmAE pennGW	500
+全國性	tsuanGE kopFQ sengDE	1000
+tsuân-kok-sèng	tsuanGE kopFQ sengDE	500
 全盤	tsuamGE puannGW	1000
 tsuân-puânn	tsuamGE puannGW	500
+作祟	tsopFQ suiJE	1000
+tsok-suī	tsopFQ suiJE	500
+準確度	tsunSQ khotFQ tooJE	1000
+準確度	tsunSQ khatFQ tooJE	1000
+tsún-khak-tōo	tsunSQ khotFQ tooJE	500
+tsún-khak-tōo	tsunSQ khatFQ tooJE	500
+船票	tsumGE phioDE	1000
+tsûn-phiò	tsumGE phioDE	500
+浴室	epKE sekFE	1000
+e̍k-sek	epKE sekFE	500
+獄卒	gotKE tsutFE	1000
+獄卒	gatKE tsutFE	1000
+ga̍k-tsut	gotKE tsutFE	500
+ga̍k-tsut	gatKE tsutFE	500
 玉璽	giopKE suSR	1000
 gio̍k-sú	giopKE suSR	500
 玉璽	gepKE suSR	1000
 ge̍k-sú	gepKE suSR	200
 戇囡仔	gongJE ginSQ naSR	1000
 gōng-gín-á	gongJE ginSQ naSR	500
+學制	hotKE tseDE	1000
+學制	hatKE tseDE	1000
+ha̍k-tsè	hotKE tseDE	500
+ha̍k-tsè	hatKE tseDE	500
+學籍	hotKE tsekKQ	1000
+學籍	hatKE tsekKQ	1000
+ha̍k-tse̍k	hotKE tsekKQ	500
+ha̍k-tse̍k	hatKE tsekKQ	500
+學成	hapKE sengGW	1000
+ha̍k-sêng	hapKE sengGW	500
+學生證	hapKE sengAE tsengDE	1000
+ha̍k-seng-tsèng	hapKE sengAE tsengDE	500
 學術界	hapKE sutKE kaiDE	1000
 ha̍k-su̍t-kài	hapKE sutKE kaiDE	500
 學術性	hapKE sutKE sengDE	1000
 ha̍k-su̍t-sèng	hapKE sutKE sengDE	500
+合作社	hapKE tsopFQ siaJE	1000
+ha̍p-tsok-siā	hapKE tsopFQ siaJE	500
+或是	hepKE siJE	1000
+he̍k-sī	hepKE siJE	500
 顯本事	hiamSQ punSQ suJE	1000
 hián-pún-sū	hiamSQ punSQ suJE	500
+向北	hionmDQ pakFE	1000
+hiònn-pak	hionmDQ pakFE	200
 香包	hionmAE pauAQ	1000
 hionn-pau	hionmAE pauAQ	500
+河北省	hoGE papFQ sengSR	1000
+Hô-pak-séng	hoGE papFQ sengSR	500
+河北省	hoGE papFQ sennSR	1000
+Hô-pak-sénn	hoGE papFQ sennSR	200
 橫霸	huainmGE paDE	1000
 huâinn-pà	huainmGE paDE	500
+反叛	huamSQ puanJE	1000
+huán-puān	huamSQ puanJE	500
+患病	huamJE pennJE	1000
+huān-pēnn	huamJE pennJE	500
 番仔菜	huanAE naSQ tshaiDE	1000
 huan-á-tshài	huanAE naSQ tshaiDE	500
 番仔字	huanAE naSQ jiJE	1000
@@ -3627,6 +3747,20 @@ huan-á-jī	huanAE naSQ jiJE	500
 huan-á-kuí	huanAE naSQ kuiSR	500
 番仔衫	huanAE naSQ sannAQ	1000
 huan-á-sann	huanAE naSQ sannAQ	500
+火炭筆	hueSQ thuanmDQ pitFE	1000
+hué-thuànn-pit	hueSQ thuanmDQ pitFE	500
+複寫紙	hopKE siaSQ tsuaSR	1000
+ho̍k-siá-tsuá	hopKE siaSQ tsuaSR	500
+方向盤	hongAE hionmDQ puannGW	1000
+hong-hiònn-puânn	hongAE hionmDQ puannGW	200
+副產品	huDQ samSQ phinSR	1000
+hù-sán-phín	huDQ samSQ phinSR	500
+分班	pumAE panAQ	1000
+pun-pan	pumAE panAQ	500
+婚配	humAE phueDE	1000
+分辯	humAE pianJE	1000
+影評	ianmSQ phengGW	1000
+iánn-phêng	ianmSQ phengGW	500
 音唱盤	imAE tshionmDQ puannGW	1000
 im-tshiònn-puânn	imAE tshionmDQ puannGW	500
 音樂系	imAE bakKE heJE	1000
@@ -3653,76 +3787,259 @@ im-ga̍k-tâi	imAE bakKE taiGW	500
 im-ga̍k-thiann	imAE gotKE thiannAQ	500
 im-ga̍k-thiann	imAE gatKE thiannAQ	500
 im-ga̍k-thiann	imAE bakKE thiannAQ	500
+躍升	iopKE sengAQ	1000
+io̍k-seng	iopKE sengAQ	500
+育成	iopKE sengGW	1000
+io̍k-sêng	iopKE sengGW	500
+洋房	ionmGE pangGW	1000
+iônn-pâng	ionmGE pangGW	500
+樣品	ionmJE phinSR	1000
+iōnn-phín	ionmJE phinSR	500
+樣本	ionmJE punSR	1000
+iōnn-pún	ionmJE punSR	500
+人民幣	jinGE bimGE peDE	1000
+jîn-bîn-pè	jinGE bimGE peDE	500
+弱小	jiopKE sioSR	1000
+jio̍k-sió	jiopKE sioSR	500
 戒毒所	kaiDQ topKE sooSR	1000
 kài-to̍k-sóo	kaiDQ topKE sooSR	500
-空腹肚	khangAE potFQ tooSR	1000
+感言	kamSQ bianGW	1000
+kám-giân	kamSQ bianGW	500
+感言	kamSQ banGW	1000
+kám-gân	kamSQ banGW	200
+激進派	kekFQ tsimDQ phaiDE	1000
+kek-tsìn-phài	kekFQ tsimDQ phaiDE	500
+亟需	kepFQ suAQ	1000
+kek-su	kepFQ suAQ	500
+確知	khotFQ tsaiAQ	1000
+確知	khatFQ tsaiAQ	1000
+khak-tsai	khotFQ tsaiAQ	500
+khak-tsai	khatFQ tsaiAQ	500
+確證	khotFQ tsengDE	1000
+確證	khatFQ tsengDE	1000
+khak-tsèng	khotFQ tsengDE	500
+khak-tsèng	khatFQ tsengDE	500
+確是	khapFQ siJE	1000
+khak-sī	khapFQ siJE	500
 空腹肚	khangAE patFQ tooSR	1000
-khang-pak-tóo	khangAE potFQ tooSR	500
+空腹肚	khangAE potFQ tooSR	1000
 khang-pak-tóo	khangAE patFQ tooSR	500
+khang-pak-tóo	khangAE potFQ tooSR	500
 剋星	khepFQ sengAQ	1000
 khek-seng	khepFQ sengAQ	500
 看目色	khuannDQ bapKE sekFE	1000
 khuànn-ba̍k-sek	khuannDQ bapKE sekFE	500
 看病人	khuanmDQ pennJE langGW	1000
 khuànn-pēnn-lâng	khuanmDQ pennJE langGW	500
+看扁	khuanmDQ pinnSR	1000
+khuànn-pínn	khuanmDQ pinnSR	500
+環保局	khuamGE poSQ kiokKQ	1000
+khuân-pó-kio̍k	khuamGE poSQ kiokKQ	500
+環保局	huamGE poSQ kiokKQ	1000
+huân-pó-kio̍k	huamGE poSQ kiokKQ	200
+區域性	khuAE hepKE sengDE	1000
+khu-he̍k-sèng	khuAE hepKE sengDE	500
 鹹牛奶	kiamGE buGE lengAQ	1000
 kiâm-gû-leng	kiamGE buGE lengAQ	500
 鹹牛奶	kiamGE buGE niAQ	1000
 kiâm-gû-ni	kiamGE buGE niAQ	200
+建築商	kianDQ tiopKE siongAQ	1000
+kiàn-tio̍k-siong	kianDQ tiopKE siongAQ	500
+金錢豹	kimAE tsinmGE paDE	1000
+kim-tsînn-pà	kimAE tsinmGE paDE	500
+金錢豹	kimAE tsinmGE phauDE	1000
+kim-tsînn-phàu	kimAE tsinmGE phauDE	200
+金銀	kimAE binGW	1000
+kim-gîn	kimAE binGW	500
+緊迫	kimSQ pekFE	1000
+kín-pek	kimSQ pekFE	500
+緊閉	kimSQ piDE	1000
+kín-pì	kimSQ piDE	500
+根部	kimAE pooJE	1000
+kin-pōo	kimAE pooJE	500
+根部	kumAE pooJE	1000
+kun-pōo	kumAE pooJE	200
+趕辦	kuanmSQ panJE	1000
+kuánn-pān	kuanmSQ panJE	500
+國稅	kopFQ sueDE	1000
+kok-suè	kopFQ sueDE	500
+滾邊	kumSQ pinnAQ	1000
+kún-pinn	kumSQ pinnAQ	500
+頸部	kumSQ pooJE	1000
+kún-pōo	kumSQ pooJE	500
+蠟燭心	lahKE tsepFQ simAQ	1000
+la̍h-tsek-sim	lahKE tsepFQ simAQ	500
+難保	lamGE poSR	1000
+lân-pó	lamGE poSR	500
 歷史學	lepKE suSQ hakKQ	1000
 le̍k-sú-ha̍k	lepKE suSQ hakKQ	500
+歷史系	lepKE suSQ heJE	1000
+le̍k-sú-hē	lepKE suSQ heJE	500
 歷史家	lepKE suSQ kaAQ	1000
 le̍k-sú-ka	lepKE suSQ kaAQ	500
 歷史家	lepKE suSQ keeAQ	1000
 le̍k-sú-kee	lepKE suSQ keeAQ	200
 歷史性	lepKE suSQ sengDE	1000
 le̍k-sú-sèng	lepKE suSQ sengDE	500
+連敗	liamGE paiJE	1000
+liân-pāi	liamGE paiJE	500
+練兵	liamJE pengAQ	1000
+liān-peng	liamJE pengAQ	500
 亂變	luamJE pianDE	1000
 luān-piàn	luamJE pianDE	500
 亂變	luamJE pinnDE	1000
 luān-pìnn	luamJE pinnDE	200
 馬克思	maSQ khepFQ suAQ	1000
 Má-khek-su	maSQ khepFQ suAQ	500
+遠播	uamSQ pooDE	1000
+uán-pòo	uamSQ pooDE	500
+完畢	uamGE pitFE	1000
+uân-pit	uamGE pitFE	500
+閱覽室	uaKE lamSQ sekFE	1000
+ua̍t-lám-sek	uaKE lamSQ sekFE	500
+惡習	opFQ sipKQ	1000
+ok-si̍p	opFQ sipKQ	500
+惡煞	opFQ suahFE	1000
+ok-suah	opFQ suahFE	500
+湖北省	ooGE papFQ sengSR	1000
+Ôo-pak-séng	ooGE papFQ sengSR	500
+湖北省	ooGE papFQ sennSR	1000
+Ôo-pak-sénn	ooGE papFQ sennSR	200
 縛身	papKE sinAQ	1000
 pa̍k-sin	papKE sinAQ	500
+北大	potFQ taiJE	1000
+北大	patFQ taiJE	1000
+Pak-tāi	potFQ taiJE	500
+Pak-tāi	patFQ taiJE	500
+北大	patFQ tuaJE	1000
+北大	potFQ tuaJE	1000
+Pak-tuā	patFQ tuaJE	200
+Pak-tuā	potFQ tuaJE	200
+腹地	potFQ teJE	1000
+腹地	patFQ teJE	1000
+pak-tē	potFQ teJE	500
+pak-tē	patFQ teJE	500
+班別	pamAE piatKQ	1000
+pan-pia̍t	pamAE piatKQ	500
 騙步	phiamDQ pooJE	1000
 phiàn-pōo	phiamDQ pooJE	500
+偏北	phiamAE pakFE	1000
+phian-pak	phiamAE pakFE	500
+品評	phimSQ phengGW	1000
+phín-phêng	phimSQ phengGW	500
+本部	pumSQ pooJE	1000
 三斑	sanmAE panAQ	1000
 sann-pan	sanmAE panAQ	500
 三白	sanmAE peehKQ	1000
 sann-pe̍eh	sanmAE peehKQ	500
+三部曲	sanmAE pooJE khekFE	1000
+sann-pōo-khek	sanmAE pooJE khekFE	500
+新兵	simAE pengAQ	1000
+sîn-peng	simGE pengAQ	500
+神兵	simGE pengAQ	1000
+sin-peng	simAE pengAQ	500
+新編	simAE pianAQ	1000
+sin-pian	simAE pianAQ	500
+新片	simAE phinnDE	1000
+sin-phìnn	simAE phinnDE	500
+屬實	siopKE sitKQ	1000
+sio̍k-si̍t	siopKE sitKQ	500
+想辦法	sionmJE panJE huatFE	1000
+siōnn-pān-huat	sionmJE panJE huatFE	500
+想必	sionmJE pitFE	1000
+siōnn-pit	sionmJE pitFE	500
+選派	suamSQ phaiDE	1000
+suán-phài	suamSQ phaiDE	500
+選拔	suamSQ puatKQ	1000
+suán-pua̍t	suamSQ puatKQ	500
+傘兵	suanmDQ pengAQ	1000
+suànn-peng	suanmDQ pengAQ	500
 山邊	suanmAE pinnAQ	1000
 suann-pinn	suanmAE pinnAQ	500
+速成	sopFQ sengGW	1000
+sok-sêng	sopFQ sengGW	500
+純樸	sumGE phokFE	1000
+sûn-phok	sumGE phokFE	500
+逐條	totKE tiauGW	1000
+逐條	tatKE tiauGW	1000
+ta̍k-tiâu	totKE tiauGW	500
+ta̍k-tiâu	tatKE tiauGW	500
 蛋白質	tamJE peehKE tsitFE	1000
 tān-pe̍eh-tsit	tamJE peehKE tsitFE	500
 蛋白質	tamJE pekKE tsitFE	1000
 tān-pe̍k-tsit	tamJE pekKE tsitFE	200
+敵視	tepKE siJE	1000
+te̍k-sī	tepKE siJE	500
+特赦	tepKE siaDE	1000
+te̍k-sià	tepKE siaDE	500
+特殊性	tepKE suGE sengDE	1000
+te̍k-sû-sèng	tepKE suGE sengDE	500
+竹掃帚	tepFQ sauDQ tshiuSR	1000
+tek-sàu-tshiú	tepFQ sauDQ tshiuSR	500
+竹扇	tepFQ sinnDE	1000
+tek-sìnn	tepFQ sinnDE	500
 頂半晡	tengSQ puanmDQ pooAQ	1000
 téng-puànn-poo	tengSQ puanmDQ pooAQ	500
+讀取	thatKE tshuSR	1000
+讀取	thotKE tshuSR	1000
+tha̍k-tshú	thatKE tshuSR	500
+tha̍k-tshú	thotKE tshuSR	500
+讀書人	thotKE tsuAE langGW	1000
+讀書人	thatKE tsuAE langGW	1000
+tha̍k-tsu-lâng	thotKE tsuAE langGW	500
+tha̍k-tsu-lâng	thatKE tsuAE langGW	500
 頭殼心	thauGE khapFQ simAQ	1000
 thâu-khak-sim	thauGE khapFQ simAQ	500
-頭殼頂	thauGE khatFQ tengSR	1000
 頭殼頂	thauGE khotFQ tengSR	1000
-thâu-khak-téng	thauGE khatFQ tengSR	500
+頭殼頂	thauGE khatFQ tengSR	1000
 thâu-khak-téng	thauGE khotFQ tengSR	500
-頭殼碇	thauGE khatFQ tiannJE	1000
+thâu-khak-téng	thauGE khatFQ tengSR	500
 頭殼碇	thauGE khotFQ tiannJE	1000
-thâu-khak-tiānn	thauGE khatFQ tiannJE	500
+頭殼碇	thauGE khatFQ tiannJE	1000
 thâu-khak-tiānn	thauGE khotFQ tiannJE	500
-填補	thiamGE pooSR	1000
+thâu-khak-tiānn	thauGE khatFQ tiannJE	500
+thiân-pênn	thiamGE pennGW	500
 thiân-póo	thiamGE pooSR	500
+畜產品	thiopFQ sanSQ phinSR	1000
+畜產品	thiokFQ samSQ phinSR	1000
+thiok-sán-phín	thiopFQ sanSQ phinSR	500
+thiok-sán-phín	thiokFQ samSQ phinSR	500
+炭筆	thuanmDQ pitFE	1000
+thuànn-pit	thuanmDQ pitFE	500
+傳遍	thuamGE pianDE	1000
+thuân-piàn	thuamGE pianDE	500
 通訊兵	thongAE simDQ pengAQ	1000
 thong-sìn-peng	thongAE simDQ pengAQ	500
-特殊囡仔	tekKE suGE ginSQ naSR	1000
+吞併	thumAE pengDE	1000
+thun-pèng	thumAE pengDE	500
+珍品	timAE phinSR	1000
+tin-phín	timAE phinSR	500
+中間派	tiongAE kamAE phaiDE	1000
+tiong-kan-phài	tiongAE kamAE phaiDE	500
+毒殺	topKE satFE	1000
+to̍k-sat	topKE satFE	500
+獨身者	topKE sinAE tsiaSR	1000
+to̍k-sin-tsiá	topKE sinAE tsiaSR	500
+獨身漢	topKE sinAE hanDE	1000
+to̍k-sin-hàn	topKE sinAE hanDE	500
+對半分	tuiDQ puanmDQ punAQ	1000
+tuì-puànn-pun	tuiDQ puanmDQ punAQ	500
+盾牌	tumSQ paiGW	1000
+tún-pâi	tumSQ paiGW	500
+有腹腸	uJE potFQ tngGW	1000
+有腹腸	uJE patFQ tngGW	1000
+ū-pak-tn̂g	uJE potFQ tngGW	500
+ū-pak-tn̂g	uJE patFQ tngGW	500
 特殊囡仔	tepKE suGE ginSQ aSR	1000
-te̍k-sû-gín-á	tekKE suGE ginSQ naSR	500
+特殊囡仔	tekKE suGE ginSQ naSR	1000
 te̍k-sû-gín-á	tepKE suGE ginSQ aSR	500
+te̍k-sû-gín-á	tekKE suGE ginSQ naSR	500
 特殊囡仔	tiatKE suGE ginSQ naSR	1000
 tia̍t-sû-gín-á	tiatKE suGE ginSQ naSR	200
-特殊囡仔	tapKE suGE ginSQ aSR	1000
 特殊囡仔	takKE suGE ginSQ naSR	1000
-ta̍k-sû-gín-á	tapKE suGE ginSQ aSR	150
+特殊囡仔	tapKE suGE ginSQ aSR	1000
 ta̍k-sû-gín-á	takKE suGE ginSQ naSR	150
+ta̍k-sû-gín-á	tapKE suGE ginSQ aSR	150
 無確定性	boGE khatFQ tengJE sengDE	1000
 無確定性	boGE khotFQ tengJE sengDE	1000
 bô-khak-tēng-sèng	boGE khatFQ tengJE sengDE	500
@@ -3761,7 +4078,7 @@ thian-pêng-tshenn	thiamAE pengGE tshennAQ	500
 蠍仔星	giatFQ laSQ tshennAQ	1000
 giat-á-tshenn	giatFQ laSQ tshennAQ	500
 約參峇	iopFQ samAE baiAQ	1000
-iok-sam-bai	iopFQ samAE baiAQ	200
+iok-sam-bai	iopFQ samAE baiAQ	500
 鉸影片	kaAE ianmSQ phinnDE	1000
 ka-iánn-phìnn	kaAE ianmSQ phinnDE	500
 轉旁	tsuamSQ pengGW	1000
@@ -3825,6 +4142,14 @@ tsūn-tsūn-á thiànn	tsunJE tsunJE naSR thiannDE	500
 phuà-sann-phuà-khòo	phuaDQ sanmAE phuaDQ khooDE	500
 # redirects-v1
 # redirect	matsai	miatsai	miaatsai	binatsai
+# redirect	yeoh	ionn	iaunn
+# redirect	neoh	nioo	niau
+# redirect	teoh	tionn	tiaunn
+# redirect	ewe	iu
+# redirect	cheah	tsia
+# redirect	barley	ibi
+# redirect	gostan	tothe
+# redirect	bike	mooto
 # redirect	bola	bota
 # redirect	abuden	abolian
 # redirect	korea	hankok
@@ -3841,3 +4166,4 @@ phuà-sann-phuà-khòo	phuaDQ sanmAE phuaDQ khooDE	500
 # redirect	tansri	tansuli
 # redirect	tanseri	tansuli
 # redirect	datin	nateng	lateng
+# redirect	biaukin	boiaukin	beiaukin

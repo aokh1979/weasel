@@ -31,7 +31,9 @@ ba̍k-tshiāunn	bak tshiaunn	485
 ba̍k-tshiōnn-sai	bak tshiaunn sai	500
 ba̍k-tshiāunn-sai	bak tshiaunn sai	485
 báng-hionn	bang hiaunn	500
+bāng-hionn	bang hiaunn	500
 báng-hiaunn	bang hiaunn	485
+bāng-hiaunn	bang hiaunn	485
 bāng-kiû-tiônn	bang kiu tiaunn	500
 bāng-kiû-tiâunn	bang kiu tiaunn	485
 bat-siōnn	bat siaunn	500
@@ -46,6 +48,8 @@ bée-tsiōnn-sài	bee tsiaunn sai	200
 bée-tsiāunn-sài	bee tsiaunn sai	185
 bêng-tshiónn	beng tshiaunn	500
 bêng-tshiáunn	beng tshiaunn	485
+bī-iônn	bi iaunn	500
+bī-iâunn	bi iaunn	485
 bí-ko-siônn	bi ko siaunn	500
 bí-ko-siâunn	bi ko siaunn	485
 bí-tsionn	bi tsiaunn	500
@@ -70,6 +74,8 @@ bô-tshap-siōnn	bo tshap siaunn	500
 bô-tshap-siāunn	bo tshap siaunn	485
 bô-tsiōnn-ba̍k	bo tsiaunn bak	500
 bô-tsiāunn-ba̍k	bo tsiaunn bak	485
+bo̍k-sionn	bok siaunn	500
+bo̍k-siaunn	bok siaunn	485
 bo̍k-tiônn	bok tiaunn	500
 bo̍k-tiâunn	bok tiaunn	485
 bo̍k-tsionn	bok tsiaunn	500
@@ -82,16 +88,24 @@ bóo-iônn-tshenn	boo iaunn tshenn	500
 bóo-iâunn-tshenn	boo iaunn tshenn	485
 bóo-iônn-tsō	boo iaunn tso	500
 bóo-iâunn-tsō	boo iaunn tso	485
+bú-tiônn	bu tiaunn	500
+bú-tiâunn	bu tiaunn	485
 bûn-bú-tiônn	bun bu tiaunn	500
 bûn-bú-tiâunn	bun bu tiaunn	485
 bûn-tsionn	bun tsiaunn	500
 bûn-tsiaunn	bun tsiaunn	485
+é-tshiônn	e tshiaunn	500
+ê-tshiónn	e tshiaunn	500
+é-tshiâunn	e tshiaunn	485
+ê-tshiáunn	e tshiaunn	485
 ēe-poo-tiônn	ee poo tiaunn	500
 ēe-poo-tiâunn	ee poo tiaunn	485
 ēe-puànn-tiônn	ee puann tiaunn	500
 ēe-puànn-tiâunn	ee puann tiaunn	485
 e̍k-tiônn	ek tiaunn	500
 e̍k-tiâunn	ek tiaunn	485
+gâm-tsionn	gam tsiaunn	500
+gâm-tsiaunn	gam tsiaunn	485
 gâu-siōnn	gau siaunn	500
 gâu-siāunn	gau siaunn	485
 gâu-tshiònn	gau tshiaunn	500
@@ -142,8 +156,12 @@ hat-iōnn	hat iaunn	200
 hat-iāunn	hat iaunn	185
 hāu-tiónn	hau tiaunn	500
 hāu-tiáunn	hau tiaunn	485
+hāu-tiónn-sek	hau tiaunn sek	500
+hāu-tiáunn-sek	hau tiaunn sek	485
 hêng-lí-sionn	heng li siaunn	500
 hêng-lí-siaunn	heng li siaunn	485
+hêng-tiônn	heng tiaunn	500
+hêng-tiâunn	heng tiaunn	485
 hiam-kionn	hiam kiaunn	500
 hiam-kiaunn	hiam kiaunn	485
 hiam-tsio-tsiònn	hiam tsio tsiaunn	500
@@ -158,6 +176,8 @@ hionn-bîn	hiaunn bin	200
 hiaunn-bîn	hiaunn bin	185
 hionn-ēe	hiaunn ee	500
 hiaunn-ēe	hiaunn ee	485
+hiònn-guā	hiaunn gua	200
+hiàunn-guā	hiaunn gua	185
 hionn-hu	hiaunn hu	500
 hiaunn-hu	hiaunn hu	485
 hionn-huân	hiaunn huan	200
@@ -202,6 +222,10 @@ hionn-liāu	hiaunn liau	500
 hiaunn-liāu	hiaunn liau	485
 hionn-lôo	hiaunn loo	500
 hiaunn-lôo	hiaunn loo	485
+hiònn-óng	hiaunn ong	200
+hiàunn-óng	hiaunn ong	185
+hiònn-pak	hiaunn pak	200
+hiàunn-pak	hiaunn pak	185
 hionn-pau	hiaunn pau	500
 hiaunn-pau	hiaunn pau	485
 hionn-phang	hiaunn phang	500
@@ -220,6 +244,8 @@ hionn-tiān	hiaunn tian	500
 hiaunn-tiān	hiaunn tian	485
 hiònn-tiâu	hiaunn tiau	200
 hiàunn-tiâu	hiaunn tiau	185
+hionn-tiónn	hiaunn tiaunn	500
+hiaunn-tiáunn	hiaunn tiaunn	485
 hionn-tìn	hiaunn tin	200
 hiaunn-tìn	hiaunn tin	185
 hionn-tìn-tn̂g	hiaunn tin tng	200
@@ -246,6 +272,8 @@ hit-iōnn	hit iaunn	500
 hit-iāunn	hit iaunn	485
 hiu-siōnn	hiu siaunn	200
 hiu-siāunn	hiu siaunn	185
+hó-bôo-iōnn	ho boo iaunn	500
+hó-bôo-iāunn	ho boo iaunn	485
 Hok-kiàn-khionn	hok kian khiaunn	500
 Hok-kiàn-khiaunn	hok kian khiaunn	485
 hong-gua̍t-tiônn-sóo	hong guat tiaunn soo	200
@@ -254,6 +282,8 @@ hong-gue̍h-tiônn-sóo	hong gueh tiaunn soo	500
 hong-gue̍h-tiâunn-sóo	hong gueh tiaunn soo	485
 hong-hiònn	hong hiaunn	200
 hong-hiàunn	hong hiaunn	185
+hong-hiònn-puânn	hong hiaunn puann	200
+hong-hiàunn-puânn	hong hiaunn puann	185
 hong-sionn	hong siaunn	500
 hong-siaunn	hong siaunn	485
 hù-gī-tiónn	hu gi tiaunn	500
@@ -302,17 +332,23 @@ huê-siōnn-sann	hue siaunn sann	500
 huê-siāunn-sann	hue siaunn sann	485
 huê-siōnn-thâu	hue siaunn thau	500
 huê-siāunn-thâu	hue siaunn thau	485
+hué-tiônn	hue tiaunn	500
 huē-tiónn	hue tiaunn	500
 huē-tiônn	hue tiaunn	500
+hué-tiâunn	hue tiaunn	485
 huē-tiáunn	hue tiaunn	485
 huē-tiâunn	hue tiaunn	485
 hué-tsòng-tiônn	hue tsong tiaunn	500
 hué-tsòng-tiâunn	hue tsong tiaunn	485
+hún-tsionn	hun tsiaunn	500
+hún-tsiaunn	hun tsiaunn	485
 hut-iōnn	hut iaunn	150
 hut-iāunn	hut iaunn	135
 i-gím-huân-hionn	i gim huan hiaunn	200
 i-gím-huân-hiaunn	i gim huan hiaunn	185
+î-hiònn	i hiaunn	200
 ī-hionn	i hiaunn	200
+î-hiàunn	i hiaunn	185
 ī-hiaunn	i hiaunn	185
 ī-iōnn	i iaunn	500
 ī-iāunn	i iaunn	485
@@ -360,15 +396,23 @@ iōnn-iōnn	iaunn iaunn	500
 iāunn-iāunn	iaunn iaunn	485
 iōnn-iōnn-hó	iaunn iaunn ho	500
 iāunn-iāunn-hó	iaunn iaunn ho	485
+iônn-kái	iaunn kai	500
+iâunn-kái	iaunn kai	485
+iônn-kak	iaunn kak	500
+iâunn-kak	iaunn kak	485
 iônn-kak-tāu	iaunn kak tau	500
 iâunn-kak-tāu	iaunn kak tau	485
 iônn-kang	iaunn kang	500
 iônn-káng	iaunn kang	500
 iâunn-kang	iaunn kang	485
 iâunn-káng	iaunn kang	485
+iônn-kang-tshenn	iaunn kang tshenn	500
 iônn-káng-tshenn	iaunn kang tshenn	500
+iâunn-kang-tshenn	iaunn kang tshenn	485
 iâunn-káng-tshenn	iaunn kang tshenn	485
+iônn-kang-tsō	iaunn kang tso	500
 iônn-káng-tsō	iaunn kang tso	500
+iâunn-kang-tsō	iaunn kang tso	485
 iâunn-káng-tsō	iaunn kang tso	485
 iônn-kenn	iaunn kenn	200
 iâunn-kenn	iaunn kenn	185
@@ -380,6 +424,8 @@ iâunn-kiánn	iaunn kiann	485
 iâunn-kiânn	iaunn kiann	485
 iônn-kinn	iaunn kinn	500
 iâunn-kinn	iaunn kinn	485
+iônn-ko	iaunn ko	500
+iâunn-ko	iaunn ko	485
 iônn-kong-sI	iaunn kong si	500
 iâunn-kong-sI	iaunn kong si	485
 iōnn-kù	iaunn ku	500
@@ -406,16 +452,22 @@ iônn-nî	iaunn ni	500
 iâunn-nî	iaunn ni	485
 iônn-ni	iaunn ni	200
 iâunn-ni	iaunn ni	185
+iônn-pâng	iaunn pang	500
+iâunn-pâng	iaunn pang	485
 iónn-pēe	iaunn pee	200
 iáunn-pēe	iaunn pee	185
 iônn-phâng	iaunn phang	200
 iâunn-phâng	iaunn phang	185
+iōnn-phín	iaunn phin	500
+iāunn-phín	iaunn phin	485
 iônn-phuê	iaunn phue	500
 iâunn-phuê	iaunn phue	485
 iónn-puî	iaunn pui	200
 iáunn-puî	iaunn pui	185
 iónn-puīnn	iaunn puinn	200
 iáunn-puīnn	iaunn puinn	185
+iōnn-pún	iaunn pun	500
+iāunn-pún	iaunn pun	485
 iōnn-sek	iaunn sek	500
 iāunn-sek	iaunn sek	485
 iōnn-siònn	iaunn siaunn	500
@@ -424,16 +476,24 @@ iônn-som	iaunn som	500
 iâunn-som	iaunn som	485
 iônn-som-tshiu	iaunn som tshiu	500
 iâunn-som-tshiu	iaunn som tshiu	485
+iônn-sūn-heng	iaunn sun heng	500
+iâunn-sūn-heng	iaunn sun heng	485
+iônn-tê	iaunn te	500
+iâunn-tê	iaunn te	485
 iōnn-thài	iaunn thai	500
 iāunn-thài	iaunn thai	485
 iônn-tháu	iaunn thau	500
+iônn-thâu	iaunn thau	500
 iâunn-tháu	iaunn thau	485
+iâunn-thâu	iaunn thau	485
 iônn-thâu-hîn	iaunn thau hin	500
 iâunn-thâu-hîn	iaunn thau hin	485
 iónn-thng	iaunn thng	200
 iáunn-thng	iaunn thng	185
 iônn-thô	iaunn tho	500
 iâunn-thô	iaunn tho	485
+iônn-tn̂g	iaunn tng	500
+iâunn-tn̂g	iaunn tng	485
 iônn-tô	iaunn to	200
 iâunn-tô	iaunn to	185
 iônn-tshang	iaunn tshang	500
@@ -442,6 +502,8 @@ iónn-tshī	iaunn tshi	200
 iáunn-tshī	iaunn tshi	185
 iônn-tsián	iaunn tsian	500
 iâunn-tsián	iaunn tsian	485
+iônn-tsiú	iaunn tsiu	500
+iâunn-tsiú	iaunn tsiu	485
 iônn-tsong	iaunn tsong	500
 iâunn-tsong	iaunn tsong	485
 iónn-tsú	iaunn tsu	200
@@ -452,6 +514,10 @@ im-iônn	im iaunn	200
 im-iâunn	im iaunn	185
 im-tshiònn-puânn	im tshiaunn puann	500
 im-tshiàunn-puânn	im tshiaunn puann	485
+ìn-suat-tshiónn	in suat tshiaunn	500
+ìn-suat-tshiáunn	in suat tshiaunn	485
+Ìn-tōo-iônn	in too iaunn	500
+Ìn-tōo-iâunn	in too iaunn	485
 īnn-tiónn	inn tiaunn	500
 īnn-tiáunn	inn tiaunn	485
 io̍h-tshiónn	ioh tshiaunn	500
@@ -460,6 +526,10 @@ it-bôo-it-iōnn	it boo it iaunn	500
 it-bôo-it-iāunn	it boo it iaunn	485
 iû-lo̍k-tiônn	iu lok tiaunn	500
 iû-lo̍k-tiâunn	iu lok tiaunn	485
+iû-sionn	iu siaunn	500
+iû-siaunn	iu siaunn	485
+iû-tshiónn	iu tshiaunn	500
+iû-tshiáunn	iu tshiaunn	485
 jī-iōnn	ji iaunn	500
 jī-iāunn	ji iaunn	485
 jī-tiōnn	ji tiaunn	500
@@ -484,6 +554,10 @@ kà-siōnn	ka siaunn	500
 kà-siāunn	ka siaunn	485
 ka-tiónn	ka tiaunn	500
 ka-tiáunn	ka tiaunn	485
+ka-tiónn-huē	ka tiaunn hue	500
+ka-tiáunn-huē	ka tiaunn hue	485
+ka-tsiónn	ka tsiaunn	200
+ka-tsiáunn	ka tsiaunn	185
 kam-bûn-hionn	kam bun hiaunn	500
 kam-bûn-hiaunn	kam bun hiaunn	485
 kam-bûn-ian-hionn	kam bun ian hiaunn	500
@@ -508,12 +582,20 @@ kée-iōnn	kee iaunn	500
 kée-iāunn	kee iaunn	485
 kée-siōnn-te̍k	kee siaunn tek	500
 kée-siāunn-te̍k	kee siaunn tek	485
+kek-bīn-tshionn	kek bin tshiaunn	500
+kek-bīn-tshiaunn	kek bin tshiaunn	485
 kek-khionn	kek khiaunn	500
 kek-khiaunn	kek khiaunn	485
 kéng-tiónn	keng tiaunn	500
 kéng-tiáunn	keng tiaunn	485
 khah-siōnn	khah siaunn	200
 khah-siāunn	khah siaunn	185
+khang-siōnn	khang siaunn	500
+khang-siāunn	khang siaunn	485
+kháu-khionn	khau khiaunn	500
+kháu-khiaunn	khau khiaunn	485
+khì-hiònn	khi hiaunn	200
+khì-hiàunn	khi hiaunn	185
 khí-iōnn	khi iaunn	500
 khí-iāunn	khi iaunn	485
 khí-iônn-hîn	khi iaunn hin	500
@@ -528,6 +610,8 @@ khiōnn	khiaunn	500
 khiāunn	khiaunn	485
 khionn-kháu	khiaunn khau	500
 khiaunn-kháu	khiaunn khau	485
+khionn-tiāu	khiaunn tiau	500
+khiaunn-tiāu	khiaunn tiau	485
 khit-tsia̍h-siònn	khit tsiah siaunn	500
 khit-tsia̍h-siàunn	khit tsiah siaunn	485
 kho-tiónn	kho tiaunn	500
@@ -536,6 +620,8 @@ khó-tiônn	kho tiaunn	500
 kho-tiáunn	kho tiaunn	485
 khò-tiáunn	kho tiaunn	485
 khó-tiâunn	kho tiaunn	485
+khòng-tiônn	khong tiaunn	500
+khòng-tiâunn	khong tiaunn	485
 khu-tiónn	khu tiaunn	500
 khu-tiáunn	khu tiaunn	485
 khua-tsiónn	khua tsiaunn	200
@@ -554,6 +640,8 @@ ki-tiónn	ki tiaunn	500
 ki-tiônn	ki tiaunn	500
 ki-tiáunn	ki tiaunn	485
 ki-tiâunn	ki tiaunn	485
+kiàn-tshiónn	kian tshiaunn	500
+kiàn-tshiáunn	kian tshiaunn	485
 kiànn-sionn	kiann siaunn	500
 kiànn-siaunn	kiann siaunn	485
 kiau-iônn	kiau iaunn	200
@@ -590,6 +678,10 @@ kiông-tshiónn	kiong tshiaunn	500
 kiông-tshiáunn	kiong tshiaunn	485
 kiû-tiônn	kiu tiaunn	500
 kiû-tiâunn	kiu tiaunn	485
+kǹg-thih-tshiónn	kng thih tshiaunn	500
+kǹg-thih-tshiáunn	kng thih tshiaunn	485
+ko-iônn	ko iaunn	500
+ko-iâunn	ko iaunn	485
 ko-tshiònn	ko tshiaunn	500
 ko-tshiàunn	ko tshiaunn	485
 kò-tsiónn	ko tsiaunn	200
@@ -609,8 +701,10 @@ kóo-sek-kóo-hiaunn	koo sek koo hiaunn	485
 kóo-siânn-tshiônn	koo siann tshiaunn	500
 kóo-siânn-tshiâunn	koo siann tshiaunn	485
 koo-tiōnn	koo tiaunn	500
+kóo-tiònn	koo tiaunn	500
 kóo-tiónn	koo tiaunn	500
 koo-tiāunn	koo tiaunn	485
+kóo-tiàunn	koo tiaunn	485
 kóo-tiáunn	koo tiaunn	485
 kua-tshiònn-phìnn	kua tshiaunn phinn	500
 kua-tshiàunn-phìnn	kua tshiaunn phinn	485
@@ -628,6 +722,8 @@ lâ-sâm-siònn	la sam siaunn	500
 lâ-sâm-siàunn	la sam siaunn	485
 lāi-tiônn	lai tiaunn	500
 lāi-tiâunn	lai tiaunn	485
+lāi-tshiônn	lai tshiaunn	500
+lāi-tshiâunn	lai tshiaunn	485
 la̍k-tiōnn	lak tiaunn	500
 la̍k-tiāunn	lak tiaunn	485
 Lâm-iônn	lam iaunn	500
@@ -644,12 +740,16 @@ lâng-tshiônn	lang tshiaunn	500
 lâng-tshiâunn	lang tshiaunn	485
 la̍t-siònn	lat siaunn	500
 la̍t-siàunn	lat siaunn	485
+lâu-hiònn	lau hiaunn	200
+lâu-hiàunn	lau hiaunn	185
 lāu-kionn	lau kiaunn	500
 lāu-kiaunn	lau kiaunn	485
 lāu-siònn	lau siaunn	500
 lāu-siàunn	lau siaunn	485
 lêng-hionn	leng hiaunn	500
 lêng-hiaunn	leng hiaunn	485
+léng-tiônn	leng tiaunn	500
+léng-tiâunn	leng tiaunn	485
 lí-sū-tiónn	li su tiaunn	500
 lí-sū-tiáunn	li su tiaunn	485
 lí-tiónn	li tiaunn	500
@@ -660,6 +760,8 @@ liān-iônn-kenn	lian iaunn kenn	200
 liān-iâunn-kenn	lian iaunn kenn	185
 liān-iônn-kinn	lian iaunn kinn	500
 liān-iâunn-kinn	lian iaunn kinn	485
+liān-iû-tshiónn	lian iu tshiaunn	500
+liān-iû-tshiáunn	lian iu tshiaunn	485
 liân-tiónn	lian tiaunn	500
 liân-tiáunn	lian tiaunn	485
 lîm-tiônn	lim tiaunn	500
@@ -668,6 +770,8 @@ lîn-tiónn	lin tiaunn	500
 lîn-tiáunn	lin tiaunn	485
 li̍p-tiônn	lip tiaunn	500
 li̍p-tiâunn	lip tiaunn	485
+liu-peng-tiônn	liu peng tiaunn	500
+liu-peng-tiâunn	liu peng tiaunn	485
 lo̍h-tiônn	loh tiaunn	500
 lo̍h-tiâunn	loh tiaunn	485
 lông-tiônn	long tiaunn	500
@@ -692,10 +796,14 @@ mián siàu-siōnn	mian siau siaunn	500
 mián siàu-siāunn	mian siau siaunn	485
 mián-siōnn	mian siaunn	500
 mián-siāunn	mian siaunn	485
+nâ-kiû-tiônn	na kiu tiaunn	500
+nâ-kiû-tiâunn	na kiu tiaunn	485
 ná-tshiōnn	na tshiaunn	500
 ná-tshiāunn	na tshiaunn	485
 ná-tshin-tshiōnn	na tshin tshiaunn	500
 ná-tshin-tshiāunn	na tshin tshiaunn	485
+niá-thâu-iônn	nia thau iaunn	500
+niá-thâu-iâunn	nia thau iaunn	485
 nuā siònn	nua siaunn	500
 nuā siàunn	nua siaunn	485
 oo-pe̍eh-siōnn	oo peeh siaunn	500
@@ -726,6 +834,10 @@ pan-tiónn	pan tiaunn	500
 pan-tiáunn	pan tiaunn	485
 pan-tsiónn	pan tsiaunn	200
 pan-tsiáunn	pan tsiaunn	185
+pàng-iônn	pang iaunn	500
+pàng-iâunn	pang iaunn	485
+pa̍t-iōnn	pat iaunn	500
+pa̍t-iāunn	pat iaunn	485
 pat-siōnn	pat siaunn	200
 pat-siāunn	pat siaunn	185
 pau-sionn	pau siaunn	500
@@ -750,9 +862,13 @@ peng-sionn	peng siaunn	500
 peng-siaunn	peng siaunn	485
 peng-tiônn	peng tiaunn	500
 peng-tiâunn	peng tiaunn	485
+peng-tshiónn	peng tshiaunn	500
 péng-tshiônn	peng tshiaunn	500
+peng-tshiáunn	peng tshiaunn	485
 péng-tshiâunn	peng tshiaunn	485
+pênn-iônn	penn iaunn	500
 pênn-iōnn	penn iaunn	500
+pênn-iâunn	penn iaunn	485
 pênn-iāunn	penn iaunn	485
 pênn-pênn-iōnn	penn penn iaunn	500
 pênn-pênn-iāunn	penn penn iaunn	485
@@ -766,10 +882,14 @@ pháinn-khuànn-siònn	phainn khuann siaunn	500
 pháinn-khuànn-siàunn	phainn khuann siaunn	485
 phang-hionn	phang hiaunn	500
 phang-hiaunn	phang hiaunn	485
+phang-sionn	phang siaunn	500
+phang-siaunn	phang siaunn	485
 phâng-tiônn	phang tiaunn	500
 phâng-tiâunn	phang tiaunn	485
 phang-tshâ-hionn	phang tsha hiaunn	500
 phang-tshâ-hiaunn	phang tsha hiaunn	485
+pháng-tsit-tshiónn	phang tsit tshiaunn	500
+pháng-tsit-tshiáunn	phang tsit tshiaunn	485
 pháu-bée-tiônn	phau bee tiaunn	500
 pháu-bée-tiâunn	phau bee tiaunn	485
 pháu-tiônn	phau tiaunn	500
@@ -800,10 +920,14 @@ pìnn-siònn	pinn siaunn	200
 pìnn-siàunn	pinn siaunn	185
 pó-hiám-sionn	po hiam siaunn	500
 pó-hiám-siaunn	po hiam siaunn	485
+po-siónn	po siaunn	200
+po-siáunn	po siaunn	185
 pó-tiónn-peeh	po tiaunn peeh	500
 pó-tiáunn-peeh	po tiaunn peeh	485
 po-tsiónn	po tsiaunn	200
 po-tsiáunn	po tsiaunn	185
+pó-un-sionn	po un siaunn	500
+pó-un-siaunn	po un siaunn	485
 pōo-tiónn	poo tiaunn	500
 pōo-tiáunn	poo tiaunn	485
 pua̍h-kiáu-tiônn	puah kiau tiaunn	500
@@ -828,6 +952,8 @@ put-tsāi-tiônn	put tsai tiaunn	500
 put-tsāi-tiâunn	put tsai tiaunn	485
 sah-bûn-sionn	sah bun siaunn	200
 sah-bûn-siaunn	sah bun siaunn	185
+sái-hiònn	sai hiaunn	200
+sái-hiàunn	sai hiaunn	185
 sài-tiônn	sai tiaunn	500
 sài-tiâunn	sai tiaunn	485
 sàng-tsiōnn-suann	sang tsiaunn suann	500
@@ -844,6 +970,8 @@ Se-iônn-lâng	se iaunn lang	500
 Se-iâunn-lâng	se iaunn lang	485
 sè-tiōnn	se tiaunn	500
 sè-tiāunn	se tiaunn	485
+se-tshiónn	se tshiaunn	500
+se-tshiáunn	se tshiaunn	485
 sek-iōnn	sek iaunn	500
 sek-iāunn	sek iaunn	485
 sek-siònn	sek siaunn	500
@@ -890,6 +1018,10 @@ siā-tiónn	sia tiaunn	500
 siā-tiáunn	sia tiaunn	485
 siah-tshiónn	siah tshiaunn	500
 siah-tshiáunn	siah tshiaunn	485
+siāng-iōnn	siang iaunn	500
+siāng-iāunn	siang iaunn	485
+siâng-iōnn	siang iaunn	200
+siâng-iāunn	siang iaunn	185
 siāng-tiônn	siang tiaunn	500
 siāng-tiâunn	siang tiaunn	485
 siang-tiônn	siang tiaunn	200
@@ -932,6 +1064,8 @@ siònn-éng-té	siaunn eng te	500
 siàunn-éng-té	siaunn eng te	485
 siònn-éng-tiàm	siaunn eng tiam	500
 siàunn-éng-tiàm	siaunn eng tiam	485
+siónn-gîn	siaunn gin	500
+siáunn-gîn	siaunn gin	485
 siònn-gû	siaunn gu	500
 siàunn-gû	siaunn gu	485
 siónn-gue̍h	siaunn gueh	500
@@ -942,8 +1076,10 @@ siónn-hua	siaunn hua	500
 siáunn-hua	siaunn hua	485
 siōnn-huat	siaunn huat	500
 siāunn-huat	siaunn huat	485
-siónn-hua̍t	siaunn huat	200
-siáunn-hua̍t	siaunn huat	185
+siónn-huat	siaunn huat	200
+siáunn-huat	siaunn huat	185
+siónn-hua̍t	siaunn huat	80
+siáunn-hua̍t	siaunn huat	65
 siònn-iônn	siaunn iaunn	500
 siàunn-iâunn	siaunn iaunn	485
 siònn-kang	siaunn kang	200
@@ -952,8 +1088,10 @@ siònn-kang-huînn	siaunn kang huinn	200
 siàunn-kang-huînn	siaunn kang huinn	185
 siònn-káu	siaunn kau	500
 siònn-kâu	siaunn kau	500
+siōnn-kàu	siaunn kau	500
 siàunn-káu	siaunn kau	485
 siàunn-kâu	siaunn kau	485
+siāunn-kàu	siaunn kau	485
 siònn-ke	siaunn ke	500
 siàunn-ke	siaunn ke	485
 siōnn-khang-siōnn-phāng	siaunn khang siaunn phang	500
@@ -964,24 +1102,38 @@ siōnn--khí--lâi	siaunn khi lai	500
 siāunn--khí--lâi	siaunn khi lai	485
 siónn-kim	siaunn kim	500
 siáunn-kim	siaunn kim	485
+siónn-kip	siaunn kip	500
+siáunn-kip	siaunn kip	485
 siōnn-kóng	siaunn kong	500
 siāunn-kóng	siaunn kong	485
+siōnn-lâi	siaunn lai	500
+siāunn-lâi	siaunn lai	485
 sionn-láng	siaunn lang	500
 siaunn-láng	siaunn lang	485
 siònn-lêng	siaunn leng	500
 siàunn-lêng	siaunn leng	485
 siónn-lui	siaunn lui	500
 siáunn-lui	siaunn lui	485
+siōnn-pān-huat	siaunn pan huat	500
+siāunn-pān-huat	siaunn pan huat	485
 siónn-peng	siaunn peng	500
 siáunn-peng	siaunn peng	485
 sionn-phái	siaunn phai	200
 siaunn-phái	siaunn phai	185
 sionn-pháinn	siaunn phainn	500
 siaunn-pháinn	siaunn phainn	485
+siōnn-pit	siaunn pit	500
+siāunn-pit	siaunn pit	485
 siōnn-pue	siaunn pue	500
 siāunn-pue	siaunn pue	485
+siónn-sek	siaunn sek	500
+siáunn-sek	siaunn sek	485
 sionn-si	siaunn si	500
 siaunn-si	siaunn si	485
+sionn-si-pēnn	siaunn si penn	500
+siaunn-si-pēnn	siaunn si penn	485
+sionn-si-tāu	siaunn si tau	500
+siaunn-si-tāu	siaunn si tau	485
 sionn-si-tshiū	siaunn si tshiu	500
 siaunn-si-tshiū	siaunn si tshiu	485
 siónn-sù	siaunn su	500
@@ -998,6 +1150,8 @@ siōnn-tò-tuínn	siaunn to tuinn	500
 siāunn-tò-tuínn	siaunn to tuinn	485
 sionn-tsē	siaunn tse	500
 siaunn-tsē	siaunn tse	485
+siōnn-tshò	siaunn tsho	500
+siāunn-tshò	siaunn tsho	485
 siònn-tshú	siaunn tshu	500
 siōnn-tshù	siaunn tshu	500
 siàunn-tshú	siaunn tshu	485
@@ -1018,12 +1172,16 @@ siónn-uâ	siaunn ua	500
 siáunn-uâ	siaunn ua	485
 siónn-uā	siaunn ua	200
 siáunn-uā	siaunn ua	185
+siōnn-uai	siaunn uai	500
+siāunn-uai	siaunn uai	485
 sionn-uànn	siaunn uann	500
 siaunn-uànn	siaunn uann	485
 Sím-iônn	sim iaunn	500
 Sím-iâunn	sim iaunn	485
 Sím Pek-iônn	sim pek iaunn	200
 Sím Pek-iâunn	sim pek iaunn	185
+sin-iōnn	sin iaunn	500
+sin-iāunn	sin iaunn	485
 sin-khu sionn-lám	sin khu siaunn lam	500
 sin-khu siaunn-lám	sin khu siaunn lam	485
 sin-ku sionn-lám	sin ku siaunn lam	200
@@ -1044,6 +1202,8 @@ siu-tiônn	siu tiaunn	500
 siú-tiónn	siu tiaunn	500
 siu-tiâunn	siu tiaunn	485
 siú-tiáunn	siu tiaunn	485
+siū-tsiónn	siu tsiaunn	200
+siū-tsiáunn	siu tsiaunn	185
 soh-tiônn	soh tiaunn	500
 soh-tiâunn	soh tiaunn	485
 sóo-tiónn	soo tiaunn	500
@@ -1090,6 +1250,8 @@ tāu-tsiaunn	tau tsiaunn	485
 tāu-tsiàunn	tau tsiaunn	485
 tāu-tsiònn-thng	tau tsiaunn thng	500
 tāu-tsiàunn-thng	tau tsiaunn thng	485
+te̍k-tsiónn	tek tsiaunn	200
+te̍k-tsiáunn	tek tsiaunn	185
 teng-hionn	teng hiaunn	500
 teng-hiaunn	teng hiaunn	485
 tēng-iônn	teng iaunn	200
@@ -1120,18 +1282,32 @@ thiam-iû-hionn	thiam iu hiaunn	500
 thiam-iû-hiaunn	thiam iu hiaunn	485
 thih-kang-tshiónn	thih kang tshiaunn	500
 thih-kang-tshiáunn	thih kang tshiaunn	485
+thih-sionn	thih siaunn	500
+thih-siaunn	thih siaunn	485
+thih-tshiōnn	thih tshiaunn	500
+thih-tshiāunn	thih tshiaunn	485
+thiok-bo̍k-tiônn	thiok bok tiaunn	500
+thiok-bo̍k-tiâunn	thiok bok tiaunn	485
+thiu-iōnn	thiu iaunn	500
+thiu-iāunn	thiu iaunn	485
 thiu-tsiónn	thiu tsiaunn	200
 thiu-tsiáunn	thiu tsiaunn	185
 thn̂g-tshiónn	thng tshiaunn	500
 thn̂g-tshiáunn	thng tshiaunn	485
+thn̂g-tsionn	thng tsiaunn	500
+thn̂g-tsiaunn	thng tsiaunn	485
 thô-hua-hionn	tho hua hiaunn	200
 thô-hua-hiaunn	tho hua hiaunn	185
+thó-siónn	tho siaunn	200
+thó-siáunn	tho siaunn	185
 thóo-siōnn	thoo siaunn	500
 thóo-siāunn	thoo siaunn	485
 thóo-tshiônn	thoo tshiaunn	500
 thóo-tshiâunn	thoo tshiaunn	485
 thuân-tiónn	thuan tiaunn	500
 thuân-tiáunn	thuan tiaunn	485
+thui-hiònn	thui hiaunn	200
+thui-hiàunn	thui hiaunn	185
 tiám-hionn	tiam hiaunn	500
 tiám-hiaunn	tiam hiaunn	485
 tiàm-tiónn	tiam tiaunn	500
@@ -1144,6 +1320,8 @@ tiān-sionn	tian siaunn	500
 tiān-siaunn	tian siaunn	485
 tian-tó-hiònn	tian to hiaunn	200
 tian-tó-hiàunn	tian to hiaunn	185
+tiān-tshiónn	tian tshiaunn	500
+tiān-tshiáunn	tian tshiaunn	485
 tiān-tsú-tshiónn	tian tsu tshiaunn	500
 tiān-tsú-tshiáunn	tian tsu tshiaunn	485
 tiònn	tiaunn	500
@@ -1186,6 +1364,8 @@ tiōnn-lâng-kong	tiaunn lang kong	500
 tiāunn-lâng-kong	tiaunn lang kong	485
 tiōnn-lâng-má	tiaunn lang ma	500
 tiāunn-lâng-má	tiaunn lang ma	485
+tiōnn-lâng-pa	tiaunn lang pa	500
+tiāunn-lâng-pa	tiaunn lang pa	485
 tionn-lāu	tiaunn lau	500
 tiaunn-lāu	tiaunn lau	485
 tiónn-ló	tiaunn lo	150
@@ -1242,8 +1422,12 @@ tong-tiônn	tong tiaunn	500
 tong-tiâunn	tong tiaunn	485
 tôo-iōnn	too iaunn	500
 tôo-iāunn	too iaunn	485
+tóo-tiônn	too tiaunn	500
+tóo-tiâunn	too tiaunn	485
 tóo-tiònn	too tiaunn	200
 tóo-tiàunn	too tiaunn	185
+tôo-tsái-tiônn	too tsai tiaunn	500
+tôo-tsái-tiâunn	too tsai tiaunn	485
 tsá-khí-tiônn	tsa khi tiaunn	500
 tsá-khí-tiâunn	tsa khi tiaunn	485
 tsāi-tiônn	tsai tiaunn	500
@@ -1258,6 +1442,8 @@ tsa̍p-jī tshenn-siònn	tsap ji tshenn siaunn	500
 tsa̍p-jī tshenn-siàunn	tsap ji tshenn siaunn	485
 tsáu-tshiònn	tsau tshiaunn	500
 tsáu-tshiàunn	tsau tshiaunn	485
+tsè-io̍h-tshiónn	tse ioh tshiaunn	500
+tsè-io̍h-tshiáunn	tse ioh tshiaunn	485
 tsè-tsō-tshiónn	tse tso tshiaunn	500
 tsè-tsō-tshiáunn	tse tso tshiaunn	485
 tsēng-hionn	tseng hiaunn	500
@@ -1270,12 +1456,18 @@ tshân-iônn	tshan iaunn	200
 tshân-iâunn	tshan iaunn	185
 tshàu-siònn	tshau siaunn	500
 tshàu-siàunn	tshau siaunn	485
+tshau-tiônn	tshau tiaunn	500
 tsháu-tiônn	tshau tiaunn	500
+tshau-tiâunn	tshau tiaunn	485
 tsháu-tiâunn	tshau tiaunn	485
+tshàu-tsiān-siònn	tshau tsian siaunn	500
+tshàu-tsiān-siàunn	tshau tsian siaunn	485
 Tsheng-káu-hionn	tsheng kau hiaunn	200
 Tsheng-káu-hiaunn	tsheng kau hiaunn	185
 tsheng-khì-siònn	tsheng khi siaunn	500
 tsheng-khì-siàunn	tsheng khi siaunn	485
+tsheng-tiônn	tsheng tiaunn	500
+tsheng-tiâunn	tsheng tiaunn	485
 tshenn-kionn	tshenn kiaunn	500
 tshenn-kiaunn	tshenn kiaunn	485
 tshī-iônn	tshi iaunn	500
@@ -1302,17 +1494,23 @@ tshiaunn	tshiaunn	485
 tshiâunn	tshiaunn	485
 tshiónn-àn	tshiaunn an	500
 tshiáunn-àn	tshiaunn an	485
+tshiônn-bīn	tshiaunn bin	500
+tshiâunn-bīn	tshiaunn bin	485
 tshiōnn-bōng	tshiaunn bong	500
 tshiāunn-bōng	tshiaunn bong	485
 tshiōnn-bōo	tshiaunn boo	200
 tshiāunn-bōo	tshiaunn boo	185
 tshiōnn-gám	tshiaunn gam	500
 tshiāunn-gám	tshiaunn gam	485
+tshiónn-gán	tshiaunn gan	500
+tshiáunn-gán	tshiaunn gan	485
 tshiōnn-gêe	tshiaunn gee	500
 tshiāunn-gêe	tshiaunn gee	485
 tshiònn-hì	tshiaunn hi	500
 tshiàunn-hì	tshiaunn hi	485
+tshiónn-hong	tshiaunn hong	500
 tshiônn-hong	tshiaunn hong	500
+tshiáunn-hong	tshiaunn hong	485
 tshiâunn-hong	tshiaunn hong	485
 tshiònn-huat	tshiaunn huat	500
 tshiàunn-huat	tshiaunn huat	485
@@ -1322,17 +1520,25 @@ tshiônn-hún	tshiaunn hun	500
 tshiâunn-hún	tshiaunn hun	485
 tshiōnn-jūn	tshiaunn jun	500
 tshiāunn-jūn	tshiaunn jun	485
+tshiônn-kak	tshiaunn kak	500
+tshiâunn-kak	tshiaunn kak	485
 tshiōnn-kang	tshiaunn kang	500
 tshiāunn-kang	tshiaunn kang	485
+tshiónn-kàu	tshiaunn kau	500
+tshiáunn-kàu	tshiaunn kau	485
 tshiónn-kee-hué	tshiaunn kee hue	500
 tshiáunn-kee-hué	tshiaunn kee hue	485
 tshiônn-kha	tshiaunn kha	500
 tshiâunn-kha	tshiaunn kha	485
 tshiònn-khek	tshiaunn khek	500
 tshiàunn-khek	tshiaunn khek	485
+tshiònn-khí	tshiaunn khi	500
+tshiàunn-khí	tshiaunn khi	485
 tshiònn-ki	tshiaunn ki	500
+tshiônn-ki	tshiaunn ki	500
 tshiōnn-kî	tshiaunn ki	500
 tshiàunn-ki	tshiaunn ki	485
+tshiâunn-ki	tshiaunn ki	485
 tshiāunn-kî	tshiaunn ki	485
 tshiōnn-kiánn	tshiaunn kiann	500
 tshiāunn-kiánn	tshiaunn kiann	485
@@ -1342,8 +1548,12 @@ tshiónn-kiù	tshiaunn kiu	500
 tshiáunn-kiù	tshiaunn kiu	485
 tshiònn-ko-tâi	tshiaunn ko tai	500
 tshiàunn-ko-tâi	tshiaunn ko tai	485
+tshiónn-kong	tshiaunn kong	500
+tshiáunn-kong	tshiaunn kong	485
 tshiónn-koo	tshiaunn koo	500
 tshiáunn-koo	tshiaunn koo	485
+tshiónn-kòo	tshiaunn koo	200
+tshiáunn-kòo	tshiaunn koo	185
 tshiònn-kua	tshiaunn kua	500
 tshiàunn-kua	tshiaunn kua	485
 tshiònn-kua-tâi	tshiaunn kua tai	200
@@ -1384,10 +1594,14 @@ tshiònn-si-kù	tshiaunn si ku	500
 tshiàunn-si-kù	tshiaunn si ku	485
 tshiónn-siang	tshiaunn siang	200
 tshiáunn-siang	tshiaunn siang	185
+tshiōnn-sim	tshiaunn sim	500
+tshiāunn-sim	tshiaunn sim	485
 tshiōnn-sîn	tshiaunn sin	500
 tshiāunn-sîn	tshiaunn sin	485
 tshiónn-siong	tshiaunn siong	500
 tshiáunn-siong	tshiaunn siong	485
+tshiónn-siu	tshiaunn siu	500
+tshiáunn-siu	tshiaunn siu	485
 tshiônn-thâu	tshiaunn thau	500
 tshiâunn-thâu	tshiaunn thau	485
 tshiōnn-thâu	tshiaunn thau	200
@@ -1400,6 +1614,8 @@ tshiōnn-thâu-sann	tshiaunn thau sann	500
 tshiāunn-thâu-sann	tshiaunn thau sann	485
 tshiónn-tiónn	tshiaunn tiaunn	500
 tshiáunn-tiáunn	tshiaunn tiaunn	485
+tshiónn-tsáu	tshiaunn tsau	500
+tshiáunn-tsáu	tshiaunn tsau	485
 tshiōnn-tshenn-tî	tshiaunn tshenn ti	500
 tshiāunn-tshenn-tî	tshiaunn tshenn ti	485
 tshiónn-tshī	tshiaunn tshi	500
@@ -1408,6 +1624,8 @@ tshiónn-tshia-uī	tshiaunn tshia ui	500
 tshiáunn-tshia-uī	tshiaunn tshia ui	485
 tshiònn-tshut	tshiaunn tshut	500
 tshiàunn-tshut	tshiaunn tshut	485
+tshiónn-tsí	tshiaunn tsi	500
+tshiáunn-tsí	tshiaunn tsi	485
 tshiônn-tsuá	tshiaunn tsua	500
 tshiâunn-tsuá	tshiaunn tsua	485
 tshiōnn-tsuí	tshiaunn tsui	500
@@ -1427,7 +1645,11 @@ tshit-tiāunn	tshit tiaunn	485
 tshit-tsiu-iônn	tshit tsiu iaunn	500
 tshit-tsiu-iâunn	tshit tsiu iaunn	485
 tshiú-tsiónn	tshiu tsiaunn	500
+tshiú-tsiōnn	tshiu tsiaunn	500
 tshiú-tsiáunn	tshiu tsiaunn	485
+tshiú-tsiāunn	tshiu tsiaunn	485
+tshú-iōnn	tshu iaunn	500
+tshú-iāunn	tshu iaunn	485
 tshù-tiónn	tshu tiaunn	500
 tshù-tiônn	tshu tiaunn	500
 tshù-tiáunn	tshu tiaunn	485
@@ -1438,6 +1660,8 @@ tshu-tsi̍t-tionn-tsuá	tshu tsit tiaunn tsua	500
 tshu-tsi̍t-tiaunn-tsuá	tshu tsit tiaunn tsua	485
 tshuā-hiònn	tshua hiaunn	200
 tshuā-hiàunn	tshua hiaunn	185
+tshue-hiònn	tshue hiaunn	200
+tshue-hiàunn	tshue hiaunn	185
 tshuì-iônn-iônn	tshui iaunn iaunn	500
 tshuì-iâunn-iâunn	tshui iaunn iaunn	485
 tshuì-tsiōnn	tshui tsiaunn	500
@@ -1454,6 +1678,8 @@ tshyt-tiōnn	tshyt tiaunn	200
 tshyt-tiāunn	tshyt tiaunn	185
 tshyt-tsiu-iônn	tshyt tsiu iaunn	200
 tshyt-tsiu-iâunn	tshyt tsiu iaunn	185
+tsí-hiònn	tsi hiaunn	200
+tsí-hiàunn	tsi hiaunn	185
 tsí-tsiōnn	tsi tsiaunn	500
 tsí-tsiāunn	tsi tsiaunn	485
 tsia̍h-hionn	tsiah hiaunn	500
@@ -1466,6 +1692,8 @@ tsia̍h-siònn	tsiah siaunn	500
 tsia̍h-siàunn	tsiah siaunn	485
 tsia̍h sionn-pá	tsiah siaunn pa	500
 tsia̍h siaunn-pá	tsiah siaunn pa	485
+tsiān-kut-siònn	tsian kut siaunn	500
+tsiān-kut-siàunn	tsian kut siaunn	485
 tsiàn-tiônn	tsian tiaunn	500
 tsiàn-tiâunn	tsian tiaunn	485
 tsiànn-hiònn	tsiann hiaunn	150
@@ -1490,6 +1718,8 @@ tsionn-hû	tsiaunn hu	500
 tsiaunn-hû	tsiaunn hu	485
 tsiōnn-huānn	tsiaunn huann	500
 tsiāunn-huānn	tsiaunn huann	485
+tsiònn-iû	tsiaunn iu	500
+tsiàunn-iû	tsiaunn iu	485
 tsiōnn-jīm	tsiaunn jim	500
 tsiāunn-jīm	tsiaunn jim	485
 tsiōnn-kà	tsiaunn ka	500
@@ -1504,8 +1734,12 @@ tsiónn-kǹg	tsiaunn kng	200
 tsiáunn-kǹg	tsiaunn kng	185
 tsiónn-kong-sI	tsiaunn kong si	500
 tsiáunn-kong-sI	tsiaunn kong si	485
+tsionn-kôo	tsiaunn koo	500
+tsiaunn-kôo	tsiaunn koo	485
 tsiōnn-kuī	tsiaunn kui	500
 tsiāunn-kuī	tsiaunn kui	485
+tsiōnn-lâu	tsiaunn lau	500
+tsiāunn-lâu	tsiaunn lau	485
 tsiónn-lē	tsiaunn le	200
 tsiáunn-lē	tsiaunn le	185
 tsiònn-liāu	tsiaunn liau	500
@@ -1534,8 +1768,12 @@ tsionn-sann	tsiaunn sann	500
 tsiaunn-sann	tsiaunn sann	485
 tsionn-sé	tsiaunn se	500
 tsiaunn-sé	tsiaunn se	485
+tsiònn-sek	tsiaunn sek	500
 tsiōnn-sek	tsiaunn sek	500
+tsiàunn-sek	tsiaunn sek	485
 tsiāunn-sek	tsiaunn sek	485
+tsiōnn-sin	tsiaunn sin	500
+tsiāunn-sin	tsiaunn sin	485
 tsiōnn-suann	tsiaunn suann	500
 tsiāunn-suann	tsiaunn suann	485
 tsiōnn-suann-thâu	tsiaunn suann thau	500
@@ -1564,8 +1802,14 @@ tsiōnn-tshī	tsiaunn tshi	500
 tsiāunn-tshī	tsiaunn tshi	485
 tsiōnn-tshia	tsiaunn tshia	500
 tsiāunn-tshia	tsiaunn tshia	485
+tsionn-tshiū	tsiaunn tshiu	500
 tsiōnn-tshiú	tsiaunn tshiu	500
+tsiaunn-tshiū	tsiaunn tshiu	485
 tsiāunn-tshiú	tsiaunn tshiu	485
+tsiōnn-tshn̂g	tsiaunn tshng	500
+tsiāunn-tshn̂g	tsiaunn tshng	485
+tsiónn-tsiong	tsiaunn tsiong	200
+tsiáunn-tsiong	tsiaunn tsiong	185
 tsiónn-tsōng	tsiaunn tsong	200
 tsiáunn-tsōng	tsiaunn tsong	185
 tsiónn-tsōo	tsiaunn tsoo	200
@@ -1594,6 +1838,14 @@ tsit iāunn	tsit iaunn	485
 tsi̍t-iāunn	tsit iaunn	485
 tsi̍t-sî tsi̍t-iōnn	tsit si tsit iaunn	500
 tsi̍t-sî tsi̍t-iāunn	tsit si tsit iaunn	485
+tsi̍t-sionn	tsit siaunn	500
+tsi̍t-siaunn	tsit siaunn	485
+tsi̍t-tionn	tsit tiaunn	500
+tsi̍t-tiônn	tsit tiaunn	500
+tsi̍t-tiaunn	tsit tiaunn	485
+tsi̍t-tiâunn	tsit tiaunn	485
+tsi̍t-tsionn	tsit tsiaunn	200
+tsi̍t-tsiaunn	tsit tsiaunn	185
 tsiú-sionn	tsiu siaunn	500
 tsiú-siaunn	tsiu siaunn	485
 tsiu-tiónn	tsiu tiaunn	500
@@ -1602,12 +1854,26 @@ tsò-tshù-tiônn	tso tshu tiaunn	500
 tsò-tshù-tiâunn	tso tshu tiaunn	485
 tsông-iônn	tsong iaunn	500
 tsông-iâunn	tsong iaunn	485
+tsóng-tshiónn	tsong tshiaunn	500
+tsóng-tshiáunn	tsong tshiaunn	485
 tsoo-tiónn	tsoo tiaunn	500
 tsoo-tiáunn	tsoo tiaunn	485
 tsú-tionn	tsu tiaunn	500
+tsú-tiônn	tsu tiaunn	500
+tsû-tiônn	tsu tiaunn	500
 tsú-tiaunn	tsu tiaunn	485
+tsú-tiâunn	tsu tiaunn	485
+tsû-tiâunn	tsu tiaunn	485
 tsú-tshiònn	tsu tshiaunn	500
 tsú-tshiàunn	tsu tshiaunn	485
+tsuá-tionn	tsua tiaunn	500
+tsuá-tiaunn	tsua tiaunn	485
+tsuá-tsionn	tsua tsiaunn	500
+tsuá-tsiaunn	tsua tsiaunn	485
+tsuá-tsionn-tshiónn	tsua tsiaunn tshiaunn	500
+tsuá-tsiaunn-tshiáunn	tsua tsiaunn tshiaunn	485
+tsuá-tsionn-tshióng	tsua tsiaunn tshiong	200
+tsuá-tsiaunn-tshióng	tsua tsiaunn tshiong	185
 tsuân-tiônn	tsuan tiaunn	500
 tsuân-tiâunn	tsuan tiaunn	485
 tsuánn-iōnn	tsuann iaunn	500
@@ -1616,6 +1882,8 @@ tsuí-iônn-kenn	tsui iaunn kenn	200
 tsuí-iâunn-kenn	tsui iaunn kenn	185
 tsuí-iônn-kinn	tsui iaunn kinn	500
 tsuí-iâunn-kinn	tsui iaunn kinn	485
+tsuí-tshiónn	tsui tshiaunn	500
+tsuí-tshiáunn	tsui tshiaunn	485
 tsuí-uan-ionn	tsui uan iaunn	500
 tsuí-uan-iaunn	tsui uan iaunn	485
 tsûn-tiónn	tsun tiaunn	500
@@ -1634,10 +1902,16 @@ tuā-tshiōnn	tua tshiaunn	500
 tuā-tshiāunn	tua tshiaunn	485
 tuā-tsiónn	tua tsiaunn	200
 tuā-tsiáunn	tua tsiaunn	185
+tuânn-tshiònn	tuann tshiaunn	500
+tuânn-tshiàunn	tuann tshiaunn	485
 tuè-iōnn	tue iaunn	500
 tuè-iāunn	tue iaunn	485
+tui-siōnn	tui siaunn	200
+tui-siāunn	tui siaunn	185
 tuī-tiónn	tui tiaunn	500
 tuī-tiáunn	tui tiaunn	485
+tuì-tsiónn	tui tsiaunn	200
+tuì-tsiáunn	tui tsiaunn	185
 tuīnn-tsiónn	tuinn tsiaunn	500
 tuīnn-tsiáunn	tuinn tsiaunn	485
 uan-ionn	uan iaunn	500
@@ -1646,10 +1920,14 @@ uan-iaunn	uan iaunn	485
 uán-iâunn	uan iaunn	485
 ua̍t-iônn	uat iaunn	200
 ua̍t-iâunn	uat iaunn	185
+uí-guân-tiónn	ui guan tiaunn	200
+uí-guân-tiáunn	ui guan tiaunn	185
 uî-tshiônn	ui tshiaunn	500
 uî-tshiâunn	ui tshiaunn	485
 uī-tsuánn-iōnn	ui tsuann iaunn	500
 uī-tsuánn-iāunn	ui tsuann iaunn	485
+uí-uân-tiônn	ui uan tiaunn	500
+uí-uân-tiâunn	ui uan tiaunn	485
 uînn-kionn	uinn kiaunn	500
 uînn-kiaunn	uinn kiaunn	485
 uînn-kionn-hio̍h	uinn kiaunn hioh	500

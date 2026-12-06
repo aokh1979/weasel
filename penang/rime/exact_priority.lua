@@ -664,6 +664,11 @@ function M.func(input, seg, env)
     -- assemblies of single syllables do not outrank dictionary words.
     elseif emoji or genuine or fuzzy or abbreviation then
       matches[#matches+1] = {cand=cand, exact=genuine, roman=category=="romanisation", sentence=cand:get_genuine():to_sentence() ~= nil, order=#matches+1, tier=emoji and 0 or (genuine and cand._end == seg._end and (genuine_parts or 1) <= 2) and 1 or abbreviation and 2 or (not genuine and ts_by_t(cand, typed, env)) and 4 or 3}
+      -- word_alternatives.txt entries come before assembled sentences and fuzzy
+      -- matches, but after genuine dictionary words.
+      local item = matches[#matches]
+      if redirected and cand._end == seg._end then item.tier = 1.5
+      elseif item.tier == 1 and item.sentence then item.tier = 1.7 end
     else
       local group = category=="single" and 1 or category=="compound" and 2 or category=="romanisation" and 4 or 3
       if group == 2 and ts_by_t(cand, typed, env) then late_compounds[#late_compounds+1] = cand
