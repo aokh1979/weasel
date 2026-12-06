@@ -23,6 +23,7 @@ enum : UINT {
   ID_FIRST = ID_POJ,
   ID_LAST = ID_CONTINUATIONS,
   ID_THEME_AUTO = 40150,
+  ID_HANDBOOK = 40140,
   ID_THEME_FIRST = 40151
 };
 
@@ -102,6 +103,20 @@ inline Settings Load() {
   return s;
 }
 
+// The User Handbook PDF sits next to the program files (installer copies it).
+inline std::wstring HandbookPath(HMODULE module) {
+  wchar_t path[MAX_PATH] = {0};
+  GetModuleFileNameW(module, path, MAX_PATH);
+  std::wstring dir(path);
+  dir = dir.substr(0, dir.find_last_of(L"\\/") + 1);
+  return dir + L"penang_hokkien_keyboard_user_handbook.pdf";
+}
+
+inline bool HandbookPresent(HMODULE module) {
+  return GetFileAttributesW(HandbookPath(module).c_str()) !=
+         INVALID_FILE_ATTRIBUTES;
+}
+
 inline bool IsCommand(UINT id) {
   return (id >= ID_FIRST && id <= ID_LAST) ||
          (id >= ID_THEME_AUTO && id <= ID_THEME_LAST);
@@ -155,7 +170,8 @@ inline void Toggle(UINT id) {
 }
 
 // The menu shown for the input method (same items as macOS).
-inline HMENU BuildMenu() {
+// module: the text service DLL, used to find the User Handbook.
+inline HMENU BuildMenu(HMODULE module) {
   Settings s = Load();
   HMENU menu = CreatePopupMenu();
   auto add = [menu](UINT id, const wchar_t* text, bool on) {
@@ -189,6 +205,11 @@ inline HMENU BuildMenu() {
     AppendMenuW(themes, MF_STRING | (s.theme == kThemes[i].id ? MF_CHECKED : 0),
                 ID_THEME_FIRST + i, kThemes[i].name);
   AppendMenuW(menu, MF_POPUP, (UINT_PTR)themes, L"Colour Theme");
+  // User Handbook at the very bottom, only when the PDF is installed.
+  if (HandbookPresent(module)) {
+    separator();
+    AppendMenuW(menu, MF_STRING, ID_HANDBOOK, L"User Handbook");
+  }
   return menu;
 }
 

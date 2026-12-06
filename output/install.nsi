@@ -248,6 +248,8 @@ program_files:
   File "start_service.bat"
   File "stop_service.bat"
   File "weasel.dll"
+  ; Penang: User Handbook (opened from the menu and the Start menu)
+  File /nonfatal "..\penang\penang_hokkien_keyboard_user_handbook.pdf"
   ${If} ${RunningX64}
     File "weaselx64.dll"
   ${EndIf}
@@ -373,6 +375,8 @@ Section "Start Menu Shortcuts"
   CreateShortCut "$SMPROGRAMS\$(DISPLAYNAME)\$(LNKFORAPPFOLDER).lnk" "$INSTDIR\WeaselServer.exe" "/weaseldir" "$SYSDIR\shell32.dll" 19
   CreateShortCut "$SMPROGRAMS\$(DISPLAYNAME)\$(LNKFORSETUP).lnk" "$INSTDIR\WeaselSetup.exe" "" "$SYSDIR\shell32.dll" 162
   CreateShortCut "$SMPROGRAMS\$(DISPLAYNAME)\$(LNKFORUNINSTALL).lnk" "$INSTDIR\uninstall.exe" "" "$INSTDIR\uninstall.exe" 0
+  IfFileExists "$INSTDIR\penang_hokkien_keyboard_user_handbook.pdf" 0 +2
+  CreateShortCut "$SMPROGRAMS\$(DISPLAYNAME)\Penang Hokkien Keyboard User Handbook.lnk" "$INSTDIR\penang_hokkien_keyboard_user_handbook.pdf"
 
 SectionEnd
 

@@ -1,5 +1,6 @@
 #include "stdafx.h"
 #include "WeaselServerApp.h"
+#include <shellapi.h>
 #include <filesystem>
 
 WeaselServerApp::WeaselServerApp()
@@ -94,6 +95,11 @@ void WeaselServerApp::SetupMenuHandlers() {
   m_server.AddMenuHandler(ID_WEASELTRAY_LOGDIR,
                           std::bind(explore, WeaselLogPath()));
   // Penang Hokkien Keyboard menu options.
+  m_server.AddMenuHandler(penang::ID_HANDBOOK, [] {
+    ShellExecuteW(NULL, L"open", penang::HandbookPath(NULL).c_str(), NULL, NULL,
+                  SW_SHOWNORMAL);
+    return true;
+  });
   for (UINT id = penang::ID_FIRST; id <= penang::ID_THEME_LAST; ++id) {
     if (!penang::IsCommand(id))
       continue;
