@@ -172,7 +172,7 @@ STDMETHODIMP CLangBarItemButton::OnClick(TfLBIClick click,
     /* Open menu */
     HWND hwnd = _pTextService->_GetFocusedContextWindow();
     if (hwnd != NULL) {
-      HMENU popupMenu = penang::BuildMenu(g_hInst);
+      HMENU popupMenu = penang::BuildMenu(_pTextService->_GetRootDir());
       UINT wID = TrackPopupMenuEx(
           popupMenu, TPM_NONOTIFY | TPM_RETURNCMD | TPM_HORPOSANIMATION, pt.x,
           pt.y, hwnd, NULL);
@@ -184,7 +184,7 @@ STDMETHODIMP CLangBarItemButton::OnClick(TfLBIClick click,
 }
 
 STDMETHODIMP CLangBarItemButton::InitMenu(ITfMenu* pMenu) {
-  HMENU popupMenu = penang::BuildMenu(g_hInst);
+  HMENU popupMenu = penang::BuildMenu(_pTextService->_GetRootDir());
   HMENU2ITfMenu(popupMenu, pMenu);
   DestroyMenu(popupMenu);
   return S_OK;

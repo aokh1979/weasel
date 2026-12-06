@@ -96,8 +96,8 @@ void WeaselServerApp::SetupMenuHandlers() {
                           std::bind(explore, WeaselLogPath()));
   // Penang Hokkien Keyboard menu options.
   m_server.AddMenuHandler(penang::ID_HANDBOOK, [] {
-    ShellExecuteW(NULL, L"open", penang::HandbookPath(NULL).c_str(), NULL, NULL,
-                  SW_SHOWNORMAL);
+    ShellExecuteW(NULL, L"open", penang::HandbookPath(std::wstring()).c_str(),
+                  NULL, NULL, SW_SHOWNORMAL);
     return true;
   });
   for (UINT id = penang::ID_FIRST; id <= penang::ID_THEME_LAST; ++id) {

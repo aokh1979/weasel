@@ -131,6 +131,7 @@ class WeaselTSF : public ITfTextInputProcessorEx,
   /* Language bar */
   HWND _GetFocusedContextWindow();
   void _HandleLangBarMenuSelect(UINT wID);
+  std::wstring _GetRootDir();
 
   /* IPC */
   bool _EnsureServerConnected();
@@ -194,7 +195,6 @@ class WeaselTSF : public ITfTextInputProcessorEx,
   HRESULT _HandleCompartment(REFGUID guidCompartment);
 
   void _Reconnect();
-  std::wstring _GetRootDir();
 
   bool isImmersive() const {
     return (_activateFlags & TF_TMF_IMMERSIVEMODE) != 0;

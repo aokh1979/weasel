@@ -103,18 +103,25 @@ inline Settings Load() {
   return s;
 }
 
-// The User Handbook PDF sits next to the program files (installer copies it).
-inline std::wstring HandbookPath(HMODULE module) {
-  wchar_t path[MAX_PATH] = {0};
-  GetModuleFileNameW(module, path, MAX_PATH);
-  std::wstring dir(path);
-  dir = dir.substr(0, dir.find_last_of(L"\\/") + 1);
+// The User Handbook PDF sits in the program folder (installer copies it).
+// dir: the program folder. The menu DLL itself is copied to System32, so the
+// text service passes the install folder from the registry (WeaselRoot);
+// the server uses the folder of its own .exe.
+inline std::wstring HandbookPath(std::wstring dir) {
+  if (dir.empty()) {
+    wchar_t path[MAX_PATH] = {0};
+    GetModuleFileNameW(NULL, path, MAX_PATH);
+    dir = path;
+    dir = dir.substr(0, dir.find_last_of(L"\\/"));
+  }
+  if (!dir.empty() && dir.back() != L'\\' && dir.back() != L'/')
+    dir += L"\\";
   return dir + L"penang_hokkien_keyboard_user_handbook.pdf";
 }
 
-inline bool HandbookPresent(HMODULE module) {
-  return GetFileAttributesW(HandbookPath(module).c_str()) !=
-         INVALID_FILE_ATTRIBUTES;
+inline bool HandbookPresent(const std::wstring& dir) {
+  return !dir.empty() && GetFileAttributesW(HandbookPath(dir).c_str()) !=
+                             INVALID_FILE_ATTRIBUTES;
 }
 
 inline bool IsCommand(UINT id) {
@@ -170,8 +177,8 @@ inline void Toggle(UINT id) {
 }
 
 // The menu shown for the input method (same items as macOS).
-// module: the text service DLL, used to find the User Handbook.
-inline HMENU BuildMenu(HMODULE module) {
+// program_dir: the install folder, used to find the User Handbook.
+inline HMENU BuildMenu(const std::wstring& program_dir) {
   Settings s = Load();
   HMENU menu = CreatePopupMenu();
   auto add = [menu](UINT id, const wchar_t* text, bool on) {
@@ -206,7 +213,7 @@ inline HMENU BuildMenu(HMODULE module) {
                 ID_THEME_FIRST + i, kThemes[i].name);
   AppendMenuW(menu, MF_POPUP, (UINT_PTR)themes, L"Colour Theme");
   // User Handbook at the very bottom, only when the PDF is installed.
-  if (HandbookPresent(module)) {
+  if (HandbookPresent(program_dir)) {
     separator();
     AppendMenuW(menu, MF_STRING, ID_HANDBOOK, L"User Handbook");
   }
