@@ -127,9 +127,24 @@ jobs:
 
       - name: Get Rime files
         shell: pwsh
+        env:
+          RIME_DOWNLOAD_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           $ErrorActionPreference = 'Stop'
-          .\get-rime.ps1 -use dev
+          # Sign in to GitHub's API so the download is not refused when the
+          # shared build machines have used up the anonymous allowance.
+          $conf = Join-Path $env:UserProfile '.get-rime.conf.ps1'
+          "`$global:authorization = '$env:RIME_DOWNLOAD_TOKEN'" | Set-Content $conf
+          for ($i = 1; $i -le 3; $i++) {
+            .\get-rime.ps1 -use dev
+            if (Test-Path .\include\rime_api.h) { break }
+            Write-Host "Rime engine files missing; trying again in 30 s ($i of 3)"
+            Start-Sleep -Seconds 30
+          }
+          Remove-Item $conf -ErrorAction SilentlyContinue
+          if (!(Test-Path .\include\rime_api.h)) {
+            throw 'Could not download the Rime engine files'
+          }
 
       - name: Build data
         shell: pwsh
