@@ -136,7 +136,8 @@ jobs:
           $conf = Join-Path $env:UserProfile '.get-rime.conf.ps1'
           "`$global:authorization = '$env:RIME_DOWNLOAD_TOKEN'" | Set-Content $conf
           for ($i = 1; $i -le 3; $i++) {
-            .\get-rime.ps1 -use dev
+            # Same engine version as macOS (spec §1); never 'latest'.
+            .\get-rime.ps1 -use dev -tag 1.17.0
             if (Test-Path .\include\rime_api.h) { break }
             Write-Host "Rime engine files missing; trying again in 30 s ($i of 3)"
             Start-Sleep -Seconds 30
